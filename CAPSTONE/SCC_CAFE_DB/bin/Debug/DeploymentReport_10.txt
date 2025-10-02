@@ -1,0 +1,27 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Products] (Table)
+       [dbo].[Sales] (Table)
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[DeleteProduct] (Procedure)
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetAllSales] (Procedure)
+       [dbo].[GetFinancialAmount] (Procedure)
+       [dbo].[GetProductNameByProductType] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[GetProductSalesByMonth] (Procedure)
+       [dbo].[GetProductType] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+
+** Supporting actions

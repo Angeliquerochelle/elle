@@ -1,0 +1,226 @@
+﻿body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+.container {
+    max-width: 900px; 
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 90%; 
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.8rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 100%; 
+    box-sizing: border-box;
+}
+
+input[type="submit"] {
+    padding: 12px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 1rem;
+}
+
+input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.inline-selection {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 10px; 
+    align-items: flex-start; 
+}
+
+.inline-selection > div {
+    flex: 1; 
+    min-width: 150px; 
+}
+
+.inline-selection label {
+    display: block; 
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-size: 1rem;
+}
+
+.inline-selection select {
+    width: 100%; 
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+#variants_options,
+#unit_type_options,
+#units_options,
+#additional_unit_type_options,
+#additional_units_options,
+#additional_input {
+    display: none; 
+}
+
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #28a745;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+}
+
+#quantity_label,
+#additional_quantity_label,
+#percentage_discount_label {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+#quantity,
+#bags_quantity,
+#percentage_discount {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+.fade-in {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+
+.smooth-transition {
+    transition: all 0.3s ease-in-out;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+
+.fade-out {
+    animation: fadeOut 0.5s ease-in-out;
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        max-width: 100%; 
+        margin: 10px;
+        padding: 15px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select {
+        font-size: 0.9rem; 
+        padding: 10px;
+    }
+
+    input[type="submit"] {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    label {
+        font-size: 0.9rem; 
+    }
+
+    .inline-selection {
+        flex-direction: column; 
+    }
+
+        .inline-selection > div {
+            min-width: auto; 
+        }
+}
+
+@media screen and (max-width: 480px) {
+    h1 {
+        font-size: 1.2rem; 
+    }
+
+    .container {
+        padding: 10px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select {
+        font-size: 0.8rem;
+        padding: 8px;
+    }
+
+    input[type="submit"] {
+        font-size: 0.8rem;
+        padding: 8px;
+    }
+
+    label {
+        font-size: 0.8rem;
+    }
+}

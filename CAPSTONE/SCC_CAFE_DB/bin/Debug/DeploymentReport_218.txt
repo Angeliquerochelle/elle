@@ -1,0 +1,27 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The type for column OrderNumber in table [dbo].[Sales] is currently  BIGINT NULL but is being changed to  NUMERIC (18)
+         NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  NUMERIC
+         (18) NULL.
+
+** User actions
+     Alter
+       [dbo].[Sales] (Table)
+       [dbo].[InsertOrder] (Procedure)
+
+** Supporting actions
+     Refresh
+       [dbo].[DashboardChartSales] (Procedure)
+       [dbo].[FilterChartSales] (Procedure)
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[PaginatedDataFilterSales] (Procedure)
+
+The type for column OrderNumber in table [dbo].[Sales] is currently  BIGINT NULL but is being changed to  NUMERIC (18) NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  NUMERIC (18) NULL.
+If this deployment is executed, changes to [dbo].[Sales] might introduce run-time errors in [dbo].[ExcelExport].
+

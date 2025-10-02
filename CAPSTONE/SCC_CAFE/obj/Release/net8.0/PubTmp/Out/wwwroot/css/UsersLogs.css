@@ -1,0 +1,81 @@
+﻿
+.pagination-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.pagination-btn {
+    margin: 0 10px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    background-color: #f9f9f9;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+    .pagination-btn.disabled {
+        pointer-events: none;
+        color: #aaa;
+    }
+
+.table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+    .table th,
+    .table td {
+        padding: 10px;
+        border: 1px solid #ddd;
+        text-align: left;
+    }
+
+h1 {
+    text-align: left;
+    margin-top: 20px;
+    padding-left: 15px;
+    margin-bottom: 110px;
+}
+
+.delete-btn-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 10px;
+}
+
+    .delete-btn-container .btn-danger {
+        font-size: 17px;
+        padding: 8px 28px;
+    }
+
+
+@media (max-width: 1000px) { 
+    .card-body-container {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .table {
+        min-width: 600px; 
+    }
+
+        .table th, .table td {
+            padding: 8px;
+        }
+
+    h1 {
+        font-size: 1.5rem;
+        padding-left: 10px;
+    }
+
+    
+
+    
+    .hide-on-mobile {
+        display: none;
+    }
+}

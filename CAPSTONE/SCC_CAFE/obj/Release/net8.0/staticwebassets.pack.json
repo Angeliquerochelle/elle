@@ -1,0 +1,701 @@
+{
+  "Files": [
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\AccountSettings.css",
+      "PackagePath": "staticwebassets\\css\\AccountSettings.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Charts.css",
+      "PackagePath": "staticwebassets\\css\\Charts.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Index.css",
+      "PackagePath": "staticwebassets\\css\\Index.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Orders.css",
+      "PackagePath": "staticwebassets\\css\\Orders.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Pictures\\backgroud.jpg",
+      "PackagePath": "staticwebassets\\css\\Pictures\\backgroud.jpg"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Pictures\\scc-cafe-logo.png",
+      "PackagePath": "staticwebassets\\css\\Pictures\\scc-cafe-logo.png"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Products.css",
+      "PackagePath": "staticwebassets\\css\\Products.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Sales.css",
+      "PackagePath": "staticwebassets\\css\\Sales.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\Tables.css",
+      "PackagePath": "staticwebassets\\css\\Tables.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\UsersLogs.css",
+      "PackagePath": "staticwebassets\\css\\UsersLogs.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\HELP-US-OUT.txt"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\css\\font-awesome.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\animated.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\animated.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\bordered-pulled.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\core.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\core.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\fixed-width.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\font-awesome.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\icons.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\icons.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\larger.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\larger.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\list.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\list.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\mixins.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\mixins.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\path.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\path.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\rotated-flipped.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\screen-reader.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\stacked.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\stacked.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\less\\variables.less",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\less\\variables.less"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_animated.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_bordered-pulled.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_core.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_core.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_fixed-width.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_icons.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_larger.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_list.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_list.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_mixins.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_path.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_path.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_rotated-flipped.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_screen-reader.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_stacked.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\_variables.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss",
+      "PackagePath": "staticwebassets\\css\\fonts\\font-awesome-4.7.0\\scss\\font-awesome.scss"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\css\\material-design-iconic-font.css",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\css\\material-design-iconic-font.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\css\\material-design-iconic-font.min.css",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\css\\material-design-iconic-font.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.eot"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.svg"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2",
+      "PackagePath": "staticwebassets\\css\\fonts\\iconic\\fonts\\Material-Design-Iconic-Font.woff2"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Black.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Black.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-BlackItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-BlackItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Bold.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Bold.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-BoldItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-BoldItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-ExtraBold.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-ExtraBold.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-ExtraBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-ExtraBoldItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-ExtraLight.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-ExtraLight.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-ExtraLightItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-ExtraLightItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Italic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Italic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Light.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Light.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-LightItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-LightItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Medium.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Medium.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-MediumItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-MediumItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Regular.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Regular.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-SemiBold.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-SemiBold.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-SemiBoldItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-SemiBoldItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-Thin.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-Thin.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\fonts\\poppins\\Poppins-ThinItalic.ttf",
+      "PackagePath": "staticwebassets\\css\\fonts\\poppins\\Poppins-ThinItalic.ttf"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\main.css",
+      "PackagePath": "staticwebassets\\css\\main.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\util.css",
+      "PackagePath": "staticwebassets\\css\\util.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\animate\\animate.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\animate\\animate.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\animsition\\css\\animsition.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\animsition\\css\\animsition.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\animsition\\css\\animsition.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\animsition\\css\\animsition.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\animsition\\js\\animsition.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\animsition\\js\\animsition.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\animsition\\js\\animsition.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\animsition\\js\\animsition.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\js\\bootstrap.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\js\\popper.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\js\\popper.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\js\\popper.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\js\\popper.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\bootstrap\\js\\tooltip.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\bootstrap\\js\\tooltip.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\countdowntime\\countdowntime.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\countdowntime\\countdowntime.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\css-hamburgers\\hamburgers.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\css-hamburgers\\hamburgers.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\css-hamburgers\\hamburgers.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\css-hamburgers\\hamburgers.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\daterangepicker\\daterangepicker.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\daterangepicker\\daterangepicker.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\daterangepicker\\daterangepicker.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\daterangepicker\\daterangepicker.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\daterangepicker\\moment.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\daterangepicker\\moment.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\daterangepicker\\moment.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\daterangepicker\\moment.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\jquery\\jquery-3.2.1.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\jquery\\jquery-3.2.1.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\perfect-scrollbar\\perfect-scrollbar.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\perfect-scrollbar\\perfect-scrollbar.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\perfect-scrollbar\\perfect-scrollbar.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\perfect-scrollbar\\perfect-scrollbar.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\select2\\select2.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\select2\\select2.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\select2\\select2.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\select2\\select2.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\select2\\select2.min.css",
+      "PackagePath": "staticwebassets\\css\\vendor\\select2\\select2.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\css\\vendor\\select2\\select2.min.js",
+      "PackagePath": "staticwebassets\\css\\vendor\\select2\\select2.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "S:\\Capstone 101\\For Testing\\for fixed\\January 13 2025\\CAPSTONE\\SCC_CAFE\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.SCC_CAFE.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.build.SCC_CAFE.props",
+      "PackagePath": "build\\SCC_CAFE.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.SCC_CAFE.props",
+      "PackagePath": "buildMultiTargeting\\SCC_CAFE.props"
+    },
+    {
+      "Id": "obj\\Release\\net8.0\\staticwebassets\\msbuild.buildTransitive.SCC_CAFE.props",
+      "PackagePath": "buildTransitive\\SCC_CAFE.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

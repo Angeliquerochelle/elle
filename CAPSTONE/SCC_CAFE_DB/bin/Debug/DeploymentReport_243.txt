@@ -1,0 +1,43 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[LoginRecords] (Table)
+       [dbo].[ModeOfPaymentLists] (Table)
+       [dbo].[ProductNameList] (Table)
+       [dbo].[Products] (Table)
+       [dbo].[ProductTypeList] (Table)
+       [dbo].[ProductUnitList] (Table)
+       [dbo].[Roles] (Table)
+       [dbo].[Sales] (Table)
+       [dbo].[UserRoles] (Table)
+       [dbo].[Users] (Table)
+       [dbo].[FK_ProductNameList_ProductTypeList_Id] (Foreign Key)
+       [dbo].[FK_UserRoles_Users_User_Id] (Foreign Key)
+       [dbo].[FK_UserRoles_Roles_Role_Id] (Foreign Key)
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[DashboardChartSales] (Procedure)
+       [dbo].[FilterChartSales] (Procedure)
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[FindAccountById] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetAdminEmail] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[InsertOrder] (Procedure)
+       [dbo].[InsertUserLogs] (Procedure)
+       [dbo].[Login] (Procedure)
+       [dbo].[PaginatedDataFilterSales] (Procedure)
+       [dbo].[ResetPassword] (Procedure)
+       [dbo].[UpdateAdminInfo] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+       [dbo].[UpdateUserInfo] (Procedure)
+
+** Supporting actions

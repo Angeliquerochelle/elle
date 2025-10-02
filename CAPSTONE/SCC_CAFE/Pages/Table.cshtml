@@ -1,0 +1,79 @@
+﻿@page
+@model SCC_CAFE.Pages.TableModel
+@{
+    ViewData["Title"] = "Print Table";
+    Layout = "_PrintLayout";
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            window.print();
+            window.onafterprint = function () {
+                window.location.href = '/Sales';
+            };
+        });
+    </script>
+     <link rel="stylesheet" href="/css/Tables.css" />
+</head>
+<body>
+    <div class="table-container">
+        <table id="salesTable">
+            <thead>
+                <tr>
+                    <th>Order #</th>
+                    <th>Customer Name</th>
+                    <th>Product</th>
+                    <th>Type</th>
+                    <th>Unit</th>
+                    <th>Quantity</th>
+                    <th>Payment Type</th>
+                    <th>Batch Code</th>
+                    <th>Date</th>
+                    <th>Expenses</th>
+                    <th>Net</th>
+                    <th>Total Amount</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Sales2 != null && Model.Sales2.Any())
+                {
+                    decimal totalProductExpenses = Model.Sales2.Sum(s => s.ProductExpenses);
+                    decimal totalNet = Model.Sales2.Sum(s => s.Net);
+                    decimal totalAmount = Model.Sales2.Sum(s => s.TotalAmount);
+
+                    foreach (var sale in Model.Sales2)
+                    {
+                        <tr>
+                            <td>@sale.OrderNumber</td>
+                            <td>@sale.CustomerName</td>
+                            <td>@sale.ProductName</td>
+                            <td>@sale.ProductType</td>
+                            <td>@sale.UnitNameAndValue</td>
+                            <td>@sale.Quantity</td>
+                            <td>@sale.PaymentType</td>
+                            <td>@sale.BatchCode</td>
+                            <td>@sale.SaleDate.ToString("yyyy-MM-dd")</td>
+                            <td>@sale.ProductExpenses</td>
+                            <td>@sale.Net</td>
+                            <td>@sale.TotalAmount</td>
+                        </tr>
+                    }
+
+                    <tr>
+                        <td colspan="9" style="text-align:right;"><strong>Total</strong></td>
+                        <td><strong>@totalProductExpenses</strong></td>
+                        <td><strong>@totalNet</strong></td>
+                        <td><strong>@totalAmount</strong></td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+
+</body>
+</html>

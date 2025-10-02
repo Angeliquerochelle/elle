@@ -1,0 +1,1051 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Problems>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\AddProduct.sql</SourceFile>
+    <Line>13</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\AddProduct.sql</SourceFile>
+    <Line>19</Line>
+    <Column>67</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\AddProduct.sql</SourceFile>
+    <Line>21</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\AddProduct.sql</SourceFile>
+    <Line>21</Line>
+    <Column>90</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\AddProduct.sql</SourceFile>
+    <Line>27</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>41</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>42</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>43</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>44</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>56</Line>
+    <Column>19</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>120</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>121</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>122</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>123</Line>
+    <Column>15</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>131</Line>
+    <Column>19</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>132</Line>
+    <Column>19</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>133</Line>
+    <Column>19</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(10, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>20</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>22</Line>
+    <Column>50</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Int to Decimal(10, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>64</Line>
+    <Column>52</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Int to Decimal(10, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>67</Line>
+    <Column>65</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Int to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>70</Line>
+    <Column>56</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Int to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>71</Line>
+    <Column>62</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Decimal(10, 2) to Float.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>74</Line>
+    <Column>57</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Decimal(10, 2) to Float.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>74</Line>
+    <Column>33</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Float to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>74</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Decimal(10, 2) to Float.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>80</Line>
+    <Column>48</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Decimal(10, 2) to Float.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>79</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Float to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>79</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(18, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>84</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Decimal(18, 2) to Decimal(10, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>88</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>102</Line>
+    <Column>46</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>102</Line>
+    <Column>60</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to VarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>102</Line>
+    <Column>74</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Float to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>102</Line>
+    <Column>93</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>104</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>104</Line>
+    <Column>50</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>112</Line>
+    <Column>50</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>112</Line>
+    <Column>67</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to VarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>112</Line>
+    <Column>91</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Float to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>112</Line>
+    <Column>120</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>114</Line>
+    <Column>21</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from NVarChar(100) to NVarChar(50).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\InsertOrder.sql</SourceFile>
+    <Line>114</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>29</Line>
+    <Column>11</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>30</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>31</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>32</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>36</Line>
+    <Column>43</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>41</Line>
+    <Column>38</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>63</Line>
+    <Column>20</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>63</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>63</Line>
+    <Column>54</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>70</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>70</Line>
+    <Column>63</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>70</Line>
+    <Column>81</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>74</Line>
+    <Column>29</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>74</Line>
+    <Column>45</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>74</Line>
+    <Column>63</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>81</Line>
+    <Column>30</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>81</Line>
+    <Column>46</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>81</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>84</Line>
+    <Column>31</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>84</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>84</Line>
+    <Column>65</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>89</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>90</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>91</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>92</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>96</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>101</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>129</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>130</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>131</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>132</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>136</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>141</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>169</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>170</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>171</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>172</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>176</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>181</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>18</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>19</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>64</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>118</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterSales.sql</SourceFile>
+    <Line>158</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>28</Line>
+    <Column>11</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>29</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>30</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>31</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>35</Line>
+    <Column>43</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>40</Line>
+    <Column>38</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>62</Line>
+    <Column>20</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>62</Line>
+    <Column>36</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>62</Line>
+    <Column>54</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>69</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>69</Line>
+    <Column>63</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>69</Line>
+    <Column>81</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>73</Line>
+    <Column>29</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>73</Line>
+    <Column>45</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>73</Line>
+    <Column>63</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>80</Line>
+    <Column>30</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>80</Line>
+    <Column>46</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>80</Line>
+    <Column>64</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>83</Line>
+    <Column>31</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>83</Line>
+    <Column>47</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>83</Line>
+    <Column>65</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>88</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>89</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>90</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>91</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>95</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>100</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>126</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>127</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>128</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>129</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>133</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>138</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>164</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>165</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>166</Line>
+    <Column>17</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>167</Line>
+    <Column>42</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>171</Line>
+    <Column>49</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0007</Rule>
+    <ProblemDescription>Nullable columns can cause final results to be evaluated as NULL for the predicate.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>176</Line>
+    <Column>44</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>17</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from DateTime to Date.</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>18</Line>
+    <Column>13</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>63</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>115</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+  <Problem>
+    <Rule>Microsoft.Rules.Data.SR0014</Rule>
+    <ProblemDescription>Data loss might occur when casting from Integer to Decimal(5, 2).</ProblemDescription>
+    <SourceFile>S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\dbo\Stored Procedure\FilterChartSales.sql</SourceFile>
+    <Line>153</Line>
+    <Column>26</Column>
+    <Severity>Warning</Severity>
+  </Problem>
+</Problems>

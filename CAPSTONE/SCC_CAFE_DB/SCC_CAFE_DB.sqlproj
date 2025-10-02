@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>SCC_CAFE_DB</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{e11873f4-aa27-4176-9eb8-0314f539aaba}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>SCC_CAFE_DB</RootNamespace>
+    <AssemblyName>SCC_CAFE_DB</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="dbo" />
+    <Folder Include="dbo\Stored Procedure" />
+    <Folder Include="dbo\Tables" />
+    <Folder Include="dbo\Migration" />
+    <Folder Include="dbo\Tables\Accounts" />
+    <Folder Include="dbo\Tables\Product" />
+    <Folder Include="dbo\Stored Procedure\Accounts" />
+    <Folder Include="dbo\Stored Procedure\Product" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Tables\Product\ProductNameList.sql" />
+    <Build Include="dbo\Tables\Product\Products.sql" />
+    <Build Include="dbo\Tables\Product\ProductTypeList.sql" />
+    <Build Include="dbo\Tables\Product\ProductUnitList.sql" />
+    <Build Include="dbo\Tables\Product\Sales.sql" />
+    <Build Include="dbo\Tables\Accounts\Users.sql" />
+    <Build Include="dbo\Tables\Accounts\Roles.sql" />
+    <Build Include="dbo\Tables\Accounts\UserRoles.sql" />
+    <Build Include="dbo\Stored Procedure\Product\AddProduct.sql" />
+    <Build Include="dbo\Stored Procedure\Product\DashboardChartSales.sql" />
+    <Build Include="dbo\Stored Procedure\Product\FilterChartSales.sql" />
+    <Build Include="dbo\Stored Procedure\Product\FilterSales.sql" />
+    <Build Include="dbo\Stored Procedure\Product\FindProductById.sql" />
+    <Build Include="dbo\Stored Procedure\Product\GetProducts.sql" />
+    <Build Include="dbo\Stored Procedure\Product\InsertOrder.sql" />
+    <Build Include="dbo\Stored Procedure\Product\PaginatedDataFilterSales.sql" />
+    <Build Include="dbo\Stored Procedure\Product\UpdateProduct.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\Login.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\FindAccountById.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\UpdateAdminInfo.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\UpdateUserInfo.sql" />
+    <Build Include="dbo\Tables\Accounts\LoginRecords.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\InsertUserLogs.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\GetAdminEmail_1.sql" />
+    <Build Include="dbo\Stored Procedure\Accounts\ResetPassword.sql" />
+    <Build Include="dbo\Tables\Product\ModeOfPaymentLists.sql" />
+    <Build Include="dbo\Stored Procedure\Product\GetSummarySales.sql" />
+    <Build Include="dbo\Stored Procedure\Product\FinancialCalculations.sql" />
+    <Build Include="dbo\Tables\Product\ExpiredProducts.sql" />
+    <Build Include="dbo\Stored Procedure\Product\CheckProductExpiration.sql" />
+    <Build Include="dbo\Stored Procedure\Product\GetExpiredProducts.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <RefactorLog Include="SCC_CAFE_DB.refactorlog" />
+  </ItemGroup>
+  <ItemGroup>
+    <PostDeploy Include="dbo\Migration\TypeOfProductData.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dbo\test.sql" />
+  </ItemGroup>
+</Project>

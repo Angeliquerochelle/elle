@@ -1,0 +1,24 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The column [dbo].[Sales].[Product] is being dropped, data loss could occur.
+
+** User actions
+     Alter
+       [dbo].[Sales] (Table)
+       [dbo].[GetAllSales] (Procedure)
+     Create
+       [dbo].[GetProductSalesByMonth] (Procedure)
+
+** Supporting actions
+     Refresh
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[GetFinancialAmount] (Procedure)
+
+The column [dbo].[Sales].[Product] is being dropped, data loss could occur.
+

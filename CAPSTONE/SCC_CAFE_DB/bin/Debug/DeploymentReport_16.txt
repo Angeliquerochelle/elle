@@ -1,0 +1,38 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       [dbo].[ProductType]
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The column [dbo].[Products].[Unit] is being dropped, data loss could occur.
+
+** User actions
+     Alter
+       [dbo].[Products] (Table)
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+     Recreate table
+       [dbo].[ProductType] (Table)
+     Create
+       [dbo].[ProductUnit] (Table)
+       [dbo].[Unit] (Table)
+       [dbo].[FK_ProductUnit_Unit_UnitId] (Foreign Key)
+       [dbo].[FK_ProductUnit_Products_ProductId] (Foreign Key)
+       [dbo].[GetProductUnit] (Procedure)
+
+** Supporting actions
+     Drop
+       [dbo].[FK_ProductType_Type_TypeId] (Foreign Key)
+       [dbo].[FK_ProductType_Products_ProductId] (Foreign Key)
+     Create
+       [dbo].[FK_ProductType_Type_TypeId] (Foreign Key)
+       [dbo].[FK_ProductType_Products_ProductId] (Foreign Key)
+     Refresh
+       [dbo].[DeleteProduct] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+
+The column [dbo].[Products].[Unit] is being dropped, data loss could occur.
+

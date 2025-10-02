@@ -1,0 +1,30 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The type for column Name in table [dbo].[Name] is currently  NCHAR (10) NULL but is being changed to  VARCHAR (50) NULL.
+         Data loss could occur and deployment may fail if the column contains data that is incompatible with type  VARCHAR (50)
+         NULL.
+
+** User actions
+     Alter
+       [dbo].[Name] (Table)
+       [dbo].[Type] (Table)
+
+** Supporting actions
+     Refresh
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetName] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[GetType] (Procedure)
+
+The type for column Name in table [dbo].[Name] is currently  NCHAR (10) NULL but is being changed to  VARCHAR (50) NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  VARCHAR (50) NULL.
+If this deployment is executed, changes to [dbo].[Name] might introduce run-time errors in [dbo].[GetNameTypeUnit].
+If this deployment is executed, changes to [dbo].[Type] might introduce run-time errors in [dbo].[GetNameTypeUnit].
+If this deployment is executed, changes to [dbo].[Type] might introduce run-time errors in [dbo].[GetProductType].
+

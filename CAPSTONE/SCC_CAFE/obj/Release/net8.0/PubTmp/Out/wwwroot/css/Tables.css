@@ -1,0 +1,22 @@
+﻿table-container {
+    width: 100%; 
+    overflow-x: auto; 
+    -webkit-overflow-scrolling: touch; 
+}
+
+#salesTable {
+    width: 100%; 
+    border-collapse: collapse; 
+    text-align: left; 
+    font-size: 14px; 
+}
+
+#salesTable th, #salesTable td {
+    padding: 10px; 
+    border: 1px solid #ccc; 
+}
+
+#salesTable th {
+    background-color: #f4f4f4; 
+    font-weight: bold;
+}

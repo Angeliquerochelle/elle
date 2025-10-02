@@ -1,0 +1,27 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Products] (Table)
+       [dbo].[ProductType] (Table)
+       [dbo].[Sales] (Table)
+       [dbo].[Type] (Table)
+       [dbo].[FK_ProductType_Type_TypeId] (Foreign Key)
+       [dbo].[FK_ProductType_Products_ProductId] (Foreign Key)
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[DeleteProduct] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetFinancialAmount] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[GetProductSalesByMonth] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+
+** Supporting actions

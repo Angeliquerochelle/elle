@@ -1,0 +1,24 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       [dbo].[Unit]
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Recreate table
+       [dbo].[Unit] (Table)
+
+** Supporting actions
+     Drop
+       [dbo].[FK_ProductUnit_Unit_UnitId] (Foreign Key)
+     Create
+       [dbo].[FK_ProductUnit_Unit_UnitId] (Foreign Key)
+     Refresh
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[GetProductUnit] (Procedure)

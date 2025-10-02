@@ -1,0 +1,28 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The column [dbo].[Sales].[AmountDiscounted] is being dropped, data loss could occur.
+       The column [dbo].[Sales].[Discount] is being dropped, data loss could occur.
+
+** User actions
+     Alter
+       [dbo].[Sales] (Table)
+       [dbo].[DashboardChartSales] (Procedure)
+       [dbo].[FilterChartSales] (Procedure)
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[InsertOrder] (Procedure)
+       [dbo].[PaginatedDataFilterSales] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+     Create
+       [dbo].[ModeOfPaymentLists] (Table)
+
+** Supporting actions
+
+The column [dbo].[Sales].[AmountDiscounted] is being dropped, data loss could occur.
+The column [dbo].[Sales].[Discount] is being dropped, data loss could occur.
+

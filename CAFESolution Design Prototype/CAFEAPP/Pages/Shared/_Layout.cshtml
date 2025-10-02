@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - CAFE APP</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/test_project.styles.css" asp-append-version="true" />
+    <link href="https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo-details">
+            <i class="bx bxl-c-plus-plus icon"></i>
+            <div class="logo_name">SCC CAFE</div>
+            <i class="bx bx-menu" id="btn"></i>
+        </div>
+        <ul class="nav-list">
+            <li>
+                <a href="/HomePage">
+                    <i class="bx bx-grid-alt"></i>
+                    <span class="links_name">Dashboard</span>
+                </a>
+                <span class="tooltip">Dashboard</span>
+            </li>
+            <li>
+                <a href="/Sales">
+                    <i class="bx bx-coin-stack"></i>
+                    <span class="links_name">Sales</span>
+                </a>
+                <span class="tooltip">Sales</span>
+            </li>
+            <li>
+                <a href="/Orders">
+                    <i class="bx bx-cart"></i>
+                    <span class="links_name">Orders</span>
+                </a>
+                <span class="tooltip">Orders</span>
+            </li>
+            <li>
+                <a href="/Product">
+                    <i class="bx bx-bar-chart-alt-2"></i>
+                    <span class="links_name">Products</span>
+                </a>
+                <span class="tooltip">Products</span>
+            </li>
+            <li>
+                <a href="/UsersLogs">
+                    <i class="bx bx-history"></i>
+                    <span class="links_name">Users Logs</span>
+                </a>
+                <span class="tooltip">Users Logs</span>
+            </li>
+            
+            <li>
+                <a href="AccountSettings">
+                    <i class="bx bxs-user-account"></i>
+                    <span class="links_name">Account Settings</span>
+                </a>
+                <span class="tooltip">Account Settings</span>
+            </li>
+            <li>
+                <a href="/About">
+                    <i class="bx bx-info-circle"></i>
+                    <span class="links_name">About</span>
+                </a>
+                <span class="tooltip">About</span>
+            </li>
+            <li>
+                <a href="/Contact">
+                    <i class="bx bx-phone"></i>
+                    <span class="links_name">Contact</span>
+                </a>
+                <span class="tooltip">Contact</span>
+            </li>
+            <li class="profile">
+                <a href="/Logout">
+                    <i class="bx bx-log-out"></i>
+                    <span class="links_name">Logout</span>
+                </a>
+                <span  class="tooltip">Logout</span>
+            </li>
+           
+        </ul>
+    </div>
+    <div id="main-content" class="home-section">
+        <div class="container">
+            <main role="main" class="pb-3">
+                @RenderBody()
+            </main>
+        </div>
+    </div>
+
+    <script>
+       let sidebar = document.querySelector(".sidebar");
+let closeBtn = document.querySelector("#btn");
+let searchBtn = document.querySelector(".bx-search");
+
+closeBtn.addEventListener("click", ()=>{
+  sidebar.classList.toggle("open");
+  menuBtnChange();
+});
+
+searchBtn.addEventListener("click", ()=>{ 
+  sidebar.classList.toggle("open");
+  menuBtnChange(); 
+});
+
+function menuBtnChange() {
+ if(sidebar.classList.contains("open")){
+   closeBtn.classList.replace("bx-menu", "bx-menu-alt-right");
+ }else {
+   closeBtn.classList.replace("bx-menu-alt-right","bx-menu");
+ }
+}
+    </script>
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

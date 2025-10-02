@@ -1,0 +1,21 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Alter
+       [dbo].[Sales] (Table)
+       [dbo].[InsertOrder] (Procedure)
+
+** Supporting actions
+     Refresh
+       [dbo].[DashboardChartSales] (Procedure)
+       [dbo].[FilterChartSales] (Procedure)
+       [dbo].[FilterSales] (Procedure)
+       [dbo].[PaginatedDataFilterSales] (Procedure)

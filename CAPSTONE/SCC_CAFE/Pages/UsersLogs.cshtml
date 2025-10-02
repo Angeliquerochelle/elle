@@ -1,0 +1,102 @@
+﻿@page
+@model SCC_CAFE.Pages.UsersLogsModel
+@{
+    ViewData["Title"] = "User Logs";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Logs</title>
+    <link rel="stylesheet" href="/css/UsersLogs.css" />
+    
+</head>
+<body>
+
+    @if (Model.NotificationAlert == false)
+    {
+        @if (Model.ExpiredProducts != null && @Model.ExpiredProducts.Any())
+        {
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Warning!</strong> Some of your products have expired:
+
+                <ul style="margin-left: 23px;">
+                    @foreach (var product in @Model.ExpiredProducts)
+                    {
+                        <li>@product.ProductName (Expired on @product.ExpirationDate?.ToShortDateString())</li>
+                    }
+                </ul>
+                <form method="post" asp-page-handler="CloseAlert">
+                    <button type="submit" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </form>
+            </div>
+        }
+    }
+
+    <h1>User Logs</h1>
+
+    <div class="delete-btn-container">
+        <form method="post" asp-page-handler="DeleteAll" onsubmit="return confirm('Are you sure you want to delete all history?');">
+            <button type="submit" class="btn btn-danger">
+                <span>Delete</span>
+            </button>
+        </form>
+    </div>
+
+    <div class="row">
+        <div class="col-md-12">
+            <div class="card">
+                <div class="card-body">
+                    <div class="card-body-container">
+                        <table class="table">
+                            <thead>
+                                <tr>
+                                    <th class="hide-on-mobile">First Name</th> 
+                                    <th class="hide-on-mobile">Last Name</th>  
+                                    <th>User Name</th>
+                                    <th>Email</th>
+                                    <th>Role</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @if (Model.UserLogs != null && Model.UserLogs.Count > 0)
+                                {
+                                    foreach (var log in Model.UserLogs)
+                                    {
+                                        <tr>
+                                            <td class="hide-on-mobile">@log.FirstName</td> 
+                                            <td class="hide-on-mobile">@log.LastName</td>  
+                                            <td>@log.UserName</td>
+                                            <td>@log.Email</td>
+                                            <td>@log.Role</td>
+                                            <td>@log.Date.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                                        </tr>
+                                    }
+                                }
+                                else
+                                {
+                                    <tr>
+                                        <td colspan="6" class="text-center">No records found.</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="pagination-controls">
+        <a asp-page="/UsersLogs" asp-route-PageNumber="@(Model.CurrentPage - 1)" class="pagination-btn @(Model.CurrentPage <= 1 ? "disabled" : "")">
+            Previous
+        </a>
+        <span>@Model.CurrentPage</span> / <span>@Model.TotalPages</span>
+        <a asp-page="/UsersLogs" asp-route-PageNumber="@(Model.CurrentPage + 1)" class="pagination-btn @(Model.CurrentPage >= Model.TotalPages ? "disabled" : "")">
+            Next
+        </a>
+    </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+﻿@page
+@model CAFEAPP.Pages.ContactModel
+@{
+    Layout = Model.IsAuthenticated ? "_Layout" : "_UnauthenticatedLayout";
+}
+<link rel="stylesheet" href="/css/ACContact.css">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SCC CAFE</title>
+</head>
+<body>
+    @if (!Model.IsAuthenticated)
+                {
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <a class="logoC" href="#">SCC<span class="logos">CAFE</span></a>
+            </div>
+            <ul>
+                <li><a class="logoa" href="/Index">Home</a></li>
+                <li><a class="logoAbout" href="/About">About</a></li>
+                <li><a class="logoContact" href="/Contact">Contact</a></li>
+            </ul>
+            <div class="buttons">
+                    <a href="/Login" class="logina">Login</a>
+            </div>
+        </nav>
+    </div>
+    }
+    <section>
+        <h2>Contact Us</h2>
+
+        <p>If you have any questions, feedback, or inquiries, feel free to reach out to us. We'd love to hear from you!</p>
+
+        <div class="contact-info">
+            <p><strong>Facebook:</strong> Justin Marlon A. Acosta & Jhon Carlo Candari</p>
+            <p><strong>Mobile:</strong> 09xxxxxxxxx</p>
+            <p><strong>TikTok:</strong> SCC CAFE</p>
+        </div>
+    </section>
+
+</body>
+</html>

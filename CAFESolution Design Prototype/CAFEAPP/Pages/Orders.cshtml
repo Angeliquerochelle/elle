@@ -1,0 +1,153 @@
+﻿@page
+@model CAFEAPP.Pages.OrdersModel
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            margin-bottom: 10px;
+        }
+
+        input[type="text"], input[type="email"], input[type="number"], select {
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        input[type="submit"] {
+            padding: 12px;
+            background-color: #007bff;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+            input[type="submit"]:hover {
+                background-color: #0056b3;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Order Entry</h1>
+        <form action="#" method="post">
+            <label for="customer_name">Customer Name:</label>
+            <input type="text" id="customer_name" name="customer_name" required>
+
+            <label for="order_number">Order Number:</label>
+            <input type="text" id="order_number" name="order_number" required>
+
+            <label for="product">Select Product Purchased:</label>
+            <select id="product" name="product">
+                <option value="none">None</option>
+                <option value="juices">Juices</option>
+                <option value="wines">Wines</option>
+            </select>
+
+            <div id="juices_options" style="display: none;">
+                <label for="juices_type">Variants:</label>
+                <select id="juices_type" name="juices_type">
+                    <option value="lemonade">Lemonade</option>
+                    <option value="calamansi">Calamansi</option>
+                    <option value="blue_ternate">Blue Ternate</option>
+                </select>
+            </div>
+
+            <div id="wines_options" style="display: none;">
+                <label for="wines_type">Variants:</label>
+                <select id="wines_type" name="wines_type">
+                    <option value="red">Red</option>
+                    <option value="white">White</option>
+                    <option value="rose">Rosé</option>
+                </select>
+            </div>
+
+            <label for="quantity">Number of Bottles</label>
+            <input type="number" id="quantity" name="quantity" min="1" required>
+
+            <label for="additional">Additional:</label>
+            <select id="additional" name="additional">
+                <option value="none">No Additional</option>
+                <option value="bags">Bags</option>
+            </select>
+
+            <label for="percentage_discount">Percentage Discount:</label>
+            <input type="number" id="percentage_discount" name="percentage_discount" min="0" max="100" step="1">
+
+            <label for="payment">Mode of Payment:</label>
+            <select id="payment" name="payment">
+                <option value="cash">Cash</option>
+                <option value="salarydeduction">Salary Deduction</option>
+                <option value="DR">DR</option>
+            </select>
+
+            <input type="submit" value="Enter">
+        </form>
+    </div>
+
+    <script>
+        document.getElementById('product').addEventListener('change', function () {
+            var product = this.value;
+            var juicesOptions = document.getElementById('juices_options');
+            var winesOptions = document.getElementById('wines_options');
+
+            if (product === 'juices') {
+                juicesOptions.style.display = 'block';
+                winesOptions.style.display = 'none';
+            } else if (product === 'wines') {
+                winesOptions.style.display = 'block';
+                juicesOptions.style.display = 'none';
+            } else {
+                winesOptions.style.display = 'none';
+                juicesOptions.style.display = 'none';
+            }
+        });
+
+        var defaultProduct = document.getElementById('product').value;
+        if (defaultProduct === 'juices') {
+            document.getElementById('juices_options').style.display = 'block';
+        } else if (defaultProduct === 'wines') {
+            document.getElementById('wines_options').style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+

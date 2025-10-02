@@ -1,0 +1,10 @@
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\bin\Debug\SCCCAFEDB.dacpac
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\bin\Debug\SCCCAFEDB.dll
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\bin\Debug\SCCCAFEDB.pdb
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\SCCCAFEDB.sqlproj.AssemblyReference.cache
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\SCCCAFEDB.dll
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\SCCCAFEDB.pdb
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\Model.xml
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\refactor.xml
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\postdeploy.sql
+S:\IPT102\CAFESolution Design Prototype\SCCCAFEDB\obj\Debug\predeploy.sql

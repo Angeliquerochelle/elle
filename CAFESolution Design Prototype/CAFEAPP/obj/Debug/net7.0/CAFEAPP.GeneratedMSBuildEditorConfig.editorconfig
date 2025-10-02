@@ -1,0 +1,103 @@
+is_global = true
+build_property.TargetFramework = net7.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = CAFEAPP
+build_property.RootNamespace = CAFEAPP
+build_property.ProjectDir = S:\IPT102\Acosta-IPT102\CAFESolution Design Prototype\CAFEAPP\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 7.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = S:\IPT102\Acosta-IPT102\CAFESolution Design Prototype\CAFEAPP
+build_property._RazorSourceGeneratorDebug = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/About.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWJvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/AccountSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFNldHRpbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/AddRecoveryEmail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkUmVjb3ZlcnlFbWFpbC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/ForgotPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRm9yZ290UGFzc3dvcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/HomePage.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSG9tZVBhZ2UuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Orders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Product.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Sales.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2FsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Shared/_FrontPageLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9Gcm9udFBhZ2VMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Shared/_UnauthenticatedLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9VbmF1dGhlbnRpY2F0ZWRMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/UsersLogs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXNlcnNMb2dzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/IPT102/Acosta-IPT102/CAFESolution Design Prototype/CAFEAPP/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-mu80z03y2a

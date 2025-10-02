@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Roles] (Table)
+       [dbo].[UserRoles] (Table)
+       [dbo].[Users] (Table)
+       [dbo].[FK_UserRoles_Users_User_Id] (Foreign Key)
+       [dbo].[FK_UserRoles_Roles_Role_Id] (Foreign Key)
+       [dbo].[Login] (Procedure)
+
+** Supporting actions

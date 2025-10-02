@@ -1,0 +1,5 @@
+﻿CREATE TABLE [dbo].[Roles]
+(
+	[Role_Id] INT NOT NULL PRIMARY KEY IDENTITY(1,1), 
+    [Role_Name] VARCHAR(50) NULL
+)

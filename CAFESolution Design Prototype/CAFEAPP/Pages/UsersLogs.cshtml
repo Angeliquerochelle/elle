@@ -1,0 +1,78 @@
+﻿@page
+@model CAFEAPP.Pages.UsersLogsModel
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Logs</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+    </style>
+</head>
+<body>
+    <h1>User Logs</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Login Date</th>
+                <th>User Name</th>
+            </tr>
+        </thead>
+        <tbody id="historyBody">
+        </tbody>
+    </table>
+
+    <script>
+
+        function addLoginRecord(loginDate, userName) {
+            var tbody = document.getElementById('historyBody');
+            var newRow = document.createElement('tr');
+
+            var dateCell = document.createElement('td');
+            dateCell.textContent = loginDate;
+            newRow.appendChild(dateCell);
+
+            var nameCell = document.createElement('td');
+            nameCell.textContent = userName;
+            newRow.appendChild(nameCell);
+
+            tbody.appendChild(newRow);
+        }
+
+        var currentDate1 = new Date().toLocaleString();
+        var userName1 = "John Wick";
+        addLoginRecord(currentDate1, userName1);
+
+        var currentDate2 = new Date("2023-04-17T12:00:00").toLocaleString();
+        var userName2 = "Fanny Saber";
+        addLoginRecord(currentDate2, userName2);
+
+        var currentDate3 = new Date("2023-04-18T08:30:00").toLocaleString();
+        var userName3 = "Alice Johnson";
+        addLoginRecord(currentDate3, userName3);
+    </script>
+
+</body>
+</html>

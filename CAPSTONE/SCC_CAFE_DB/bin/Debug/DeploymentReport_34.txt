@@ -1,0 +1,28 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The type for column UnitValue in table [dbo].[Products] is currently  NVARCHAR (10) NULL but is being changed to 
+         VARCHAR (20) NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with
+         type  VARCHAR (20) NULL.
+
+** User actions
+     Alter
+       [dbo].[Products] (Table)
+
+** Supporting actions
+     Refresh
+       [dbo].[AddProduct] (Procedure)
+       [dbo].[DeleteProduct] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[GetProducts] (Procedure)
+       [dbo].[GetUnitValuesByProductName] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+
+The type for column UnitValue in table [dbo].[Products] is currently  NVARCHAR (10) NULL but is being changed to  VARCHAR (20) NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  VARCHAR (20) NULL.
+If this deployment is executed, changes to [dbo].[Products] might introduce run-time errors in [dbo].[GetUnitsByProductName].
+

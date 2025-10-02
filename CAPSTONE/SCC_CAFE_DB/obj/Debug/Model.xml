@@ -1,0 +1,5043 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataSchemaModel FileFormatVersion="1.2" SchemaVersion="2.9" DspName="Microsoft.Data.Tools.Schema.Sql.Sql150DatabaseSchemaProvider" CollationLcid="1033" CollationCaseSensitive="False" xmlns="http://schemas.microsoft.com/sqlserver/dac/Serialization/2012/02">
+	<Header>
+		<CustomData Category="AnsiNulls">
+			<Metadata Name="AnsiNulls" Value="True" />
+		</CustomData>
+		<CustomData Category="QuotedIdentifier">
+			<Metadata Name="QuotedIdentifier" Value="True" />
+		</CustomData>
+		<CustomData Category="CompatibilityMode">
+			<Metadata Name="CompatibilityMode" Value="150" />
+		</CustomData>
+		<CustomData Category="Reference" Type="Assembly">
+			<Metadata Name="LogicalName" Value="SCC_CAFE_DB.dll" />
+			<Metadata Name="FileName" Value="S:\CAPSTONE 101\FINAL-CAPSTONE102\CAPSTONE\SCC_CAFE_DB\OBJ\DEBUG\SCC_CAFE_DB.DLL" />
+			<Metadata Name="AssemblyName" Value="SCC_CAFE_DB" />
+			<Metadata Name="PermissionSet" Value="SAFE" />
+			<Metadata Name="Owner" Value="" />
+			<Metadata Name="GenerateSqlClrDdl" Value="True" />
+			<Metadata Name="IsVisible" Value="True" />
+			<Metadata Name="IsModelAware" Value="True" />
+			<Metadata Name="SkipCreationIfEmpty" Value="True" />
+			<Metadata Name="AssemblySymbolsName" Value="S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb" />
+		</CustomData>
+		<CustomData Category="SqlCmdVariables" Type="SqlCmdVariable" />
+	</Header>
+	<Model>
+		<Element Type="SqlDatabaseOptions">
+			<Property Name="Collation" Value="SQL_Latin1_General_CP1_CI_AS" />
+			<Property Name="IsAnsiNullDefaultOn" Value="True" />
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Property Name="IsAnsiWarningsOn" Value="True" />
+			<Property Name="IsArithAbortOn" Value="True" />
+			<Property Name="IsConcatNullYieldsNullOn" Value="True" />
+			<Property Name="IsTornPageProtectionOn" Value="False" />
+			<Property Name="IsFullTextEnabled" Value="True" />
+			<Property Name="PageVerifyMode" Value="3" />
+			<Property Name="DefaultLanguage" Value="" />
+			<Property Name="DefaultFullTextLanguage" Value="" />
+			<Property Name="QueryStoreStaleQueryThreshold" Value="367" />
+			<Relationship Name="DefaultFilegroup">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[PRIMARY]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[LoginRecords].[Log_Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[LoginRecords]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="3" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[Roles].[Role_Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[Roles]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="4" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[Users].[User_Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="5" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[Sales].[SaleId]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="6" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[ProductUnitList].[Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ProductUnitList]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="7" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[ProductTypeList].[Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ProductTypeList]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="8" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[Products].[Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="9" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[ProductNameList].[Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ProductNameList]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="10" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[ExpiredProducts].[Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="11" />
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[ModeOfPaymentLists].[ModeOfPaymenId]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ModeOfPaymentLists]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="12" />
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[AddProduct]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    IF NOT EXISTS (SELECT 1 FROM [dbo].[ProductTypeList] WHERE [Name] = @ProductType)
+    BEGIN
+        INSERT INTO [dbo].[ProductTypeList] ([Name]) VALUES (@ProductType);
+    END
+
+    DECLARE @ProductTypeId INT;
+    SELECT @ProductTypeId = Id FROM [dbo].[ProductTypeList] WHERE [Name] = @ProductType;
+
+    IF NOT EXISTS (SELECT 1 FROM [dbo].[ProductNameList] WHERE [Name] = @ProductName AND TypeId = @ProductTypeId)
+    BEGIN
+        INSERT INTO [dbo].[ProductNameList] ([Name], [TypeId]) VALUES (@ProductName, @ProductTypeId);
+    END
+
+    IF NOT EXISTS (SELECT 1 FROM [dbo].[ProductUnitList] WHERE [Name] = @Unit)
+    BEGIN
+        INSERT INTO [dbo].[ProductUnitList] ([Name]) VALUES (@Unit);
+    END
+
+    INSERT INTO [dbo].[Products] ([Name], [Type], BatchCode, [Unit], [Quantity], [UnitValue], [Price], [Expenses],[SoldProducts], [CreatedDate], [ExpirationDate], [AlcoholPercentage])
+    VALUES (@ProductName, @ProductType, @BatchCode, @Unit, @Quantity, @UnitValue, @Price, @Expenses,@SoldProducts, @CreatedDate, @ExpirationDate, @AlcoholPercentage);
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[int]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductTypeList]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductTypeList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductTypeList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductTypeList].[Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductNameList]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductNameList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductNameList].[TypeId]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductNameList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductNameList].[TypeId]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductUnitList]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductUnitList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ProductUnitList].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[SoldProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[AlcoholPercentage]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@SoldProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[AddProduct].[@AlcoholPercentage]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@ProductName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="150" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@Quantity]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@Unit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@UnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="20" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@Price]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@Expenses]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@SoldProducts]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@CreatedDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@ExpirationDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[AddProduct].[@AlcoholPercentage]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="1495" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[AddProduct]&#xD;&#xA;    @ProductName VARCHAR(50),&#xD;&#xA;    @ProductType VARCHAR(50),&#xD;&#xA;    @BatchCode VARCHAR(150),&#xD;&#xA;    @Quantity INT,&#xD;&#xA;    @Unit VARCHAR(50),&#xD;&#xA;    @UnitValue VARCHAR(20),&#xD;&#xA;    @Price DECIMAL(10, 2),&#xD;&#xA;    @Expenses DECIMAL(10, 2),&#xD;&#xA;    @SoldProducts int,&#xD;&#xA;    @CreatedDate DATETIME, &#xD;&#xA;    @ExpirationDate DATETIME,&#xD;&#xA;    @AlcoholPercentage VARCHAR(50)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[CheckProductExpiration]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    INSERT INTO [dbo].[ExpiredProducts] (
+        [Name], [Type], [Unit], [Quantity], [UnitValue], [Price], 
+        [Expenses], [SoldProducts], [Month], [CreatedDate], 
+        [BatchCode], [DateAndTime], [ExpirationDate], [AlcoholPercentage]
+    )
+    SELECT 
+        [Name], [Type], [Unit], [Quantity], [UnitValue], [Price],
+        [Expenses], [SoldProducts], FORMAT([CreatedDate], 'MMMM yyyy'), 
+        [CreatedDate], [BatchCode], [DateAndTime], [ExpirationDate], [AlcoholPercentage]
+    FROM [dbo].[Products]
+    WHERE [ExpirationDate] < GETDATE() AND [ExpirationDate] IS NOT NULL;
+
+    DELETE FROM [dbo].[Products]
+    WHERE [ExpirationDate] < GETDATE() AND [ExpirationDate] IS NOT NULL;
+
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[SoldProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Month]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[DateAndTime]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[AlcoholPercentage]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[SoldProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[DateAndTime]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[AlcoholPercentage]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="799" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[CheckProductExpiration]&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[DashboardChartSales]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    DECLARE @MaxSaleDate DATE = ISNULL(@ToDate, GETDATE());
+    DECLARE @Month1StartDate DATE = DATEFROMPARTS(YEAR(@MaxSaleDate), MONTH(@MaxSaleDate), 1);
+    DECLARE @Month2StartDate DATE = DATEADD(MONTH, -1, @Month1StartDate);
+    DECLARE @Month3StartDate DATE = DATEADD(MONTH, -2, @Month1StartDate);
+    DECLARE @Month4StartDate DATE = DATEADD(MONTH, -3, @Month1StartDate);
+
+    SELECT 
+        ProductType,
+
+        COALESCE(SUM(CASE WHEN SaleDate >= @Month1StartDate AND SaleDate < DATEADD(MONTH, 1, @Month1StartDate) THEN TotalAmount ELSE 0 END), 0) AS Month1Sales,
+        COALESCE(SUM(CASE WHEN SaleDate >= @Month2StartDate AND SaleDate < DATEADD(MONTH, 1, @Month2StartDate) THEN TotalAmount ELSE 0 END), 0) AS Month2Sales,
+        COALESCE(SUM(CASE WHEN SaleDate >= @Month3StartDate AND SaleDate < DATEADD(MONTH, 1, @Month3StartDate) THEN TotalAmount ELSE 0 END), 0) AS Month3Sales,
+        COALESCE(SUM(CASE WHEN SaleDate >= @Month4StartDate AND SaleDate < DATEADD(MONTH, 1, @Month4StartDate) THEN TotalAmount ELSE 0 END), 0) AS Month4Sales
+        
+    FROM 
+        Sales
+    GROUP BY ProductType;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[date]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[DashboardChartSales].[@ToDate]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[date]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[date]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[date]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[date]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[DashboardChartSales].[@ToDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="1226" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[DashboardChartSales]&#xD;&#xA;&#x9;@ToDate DATE&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[ExpiredProducts]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="11" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Type]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Unit]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Quantity]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[UnitValue]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="20" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Price]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Expenses]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="18" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[SoldProducts]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[Month]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[CreatedDate]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[BatchCode]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="IsMax" Value="True" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[DateAndTime]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[ExpirationDate]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[AlcoholPercentage]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ExpiredProducts].[DisplayCount]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[FilterChartSales]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @FromDate IS NULL OR @ToDate IS NULL
+    BEGIN
+        SET @FromDate = DATEADD(MONTH, -3, GETDATE());
+        SET @ToDate = GETDATE();
+    END;
+
+    BEGIN
+       SELECT 
+            s.CustomerName,
+            s.OrderNumber,
+            s.ProductName,
+            s.ProductType,
+            s.BatchCode,
+            s.UnitValue + ' ' + s.Unit AS UnitNameAndValue,
+            s.Quantity,
+            s.PaymentType,
+            s.SaleDate,
+            s.ProductExpenses,
+            (s.TotalAmount - s.ProductExpenses) AS Net,
+            s.TotalAmount
+        FROM 
+            Sales s
+        WHERE 
+             s.SaleDate BETWEEN @FromDate AND @ToDate
+            AND (@PaymentType = 'All' OR s.PaymentType = @PaymentType)
+            AND (@ProductType = 'All' OR s.ProductType = @ProductType)
+            AND (@ProductName = 'All' OR s.ProductName = @ProductName)
+            AND (@BatchCode = 'All' OR s.BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS = @BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS)
+            AND (
+                @ProductUnitValue = 'All' 
+                OR @ProductUnitValue IS NULL
+                OR CHARINDEX(@ProductUnitValue, s.UnitValue) > 0
+            )
+            AND (
+                @ProductUnit = 'All' 
+                OR @ProductUnit IS NULL
+                OR CHARINDEX(@ProductUnit, s.Unit) > 0
+            )
+        ORDER BY 
+            s.SaleDate;
+    END;
+
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@FromDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@ToDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[OrderNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductExpenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@ProductUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterChartSales].[@ProductUnit]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@FromDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@ToDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@PaymentType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@ProductName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@ProductUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@ProductUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterChartSales].[@FinancialType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="1803" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[FilterChartSales]&#xD;&#xA;  @FromDate DATE,&#xD;&#xA;    @ToDate DATE,&#xD;&#xA;    @PaymentType VARCHAR(50),&#xD;&#xA;    @ProductType VARCHAR(50),&#xD;&#xA;    @ProductName VARCHAR(50),&#xD;&#xA;    @BatchCode VARCHAR(50),&#xD;&#xA;    @ProductUnitValue VARCHAR(50),&#xD;&#xA;    @ProductUnit VARCHAR(50),&#xD;&#xA;    @FinancialType VARCHAR(50)&#xD;&#xA;   &#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[FilterSales]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @FromDate IS NULL OR @ToDate IS NULL
+    BEGIN
+        SET @FromDate = DATEADD(MONTH, -3, GETDATE());
+        SET @ToDate = GETDATE();
+    END;
+
+    BEGIN
+        SELECT 
+            s.CustomerName,
+            s.OrderNumber,
+            s.ProductName,
+            s.ProductType,
+            s.BatchCode,
+            s.UnitValue + ' ' + s.Unit AS UnitNameAndValue,
+            s.Quantity,
+            s.PaymentType,
+            s.SaleDate,
+            s.ProductExpenses,
+           (s.TotalAmount - s.ProductExpenses) AS Net,
+            s.TotalAmount
+
+        FROM 
+            Sales s
+        WHERE 
+             s.SaleDate BETWEEN @FromDate AND @ToDate
+            AND (@PaymentType = 'All' OR s.PaymentType = @PaymentType)
+            AND (@ProductType = 'All' OR s.ProductType = @ProductType)
+            AND (@ProductName = 'All' OR s.ProductName = @ProductName)
+            AND (@BatchCode = 'All' OR s.BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS = @BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS)
+            AND (
+                @ProductUnitValue = 'All' 
+                OR @ProductUnitValue IS NULL
+                OR CHARINDEX(@ProductUnitValue, s.UnitValue) > 0
+            )
+            AND (
+                @ProductUnit = 'All' 
+                OR @ProductUnit IS NULL
+                OR CHARINDEX(@ProductUnit, s.Unit) > 0
+            )
+        ORDER BY 
+            s.SaleDate
+        OFFSET (@PageNumber - 1) * @PageSize ROWS
+        FETCH NEXT @PageSize ROWS ONLY;
+    END;
+    
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@FromDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@ToDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[OrderNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductExpenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@ProductUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@ProductUnit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@PageNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FilterSales].[@PageSize]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@FromDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@ToDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@PaymentType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@ProductName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@ProductUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@ProductUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@FinancialType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@PageNumber]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FilterSales].[@PageSize]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="1934" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[FilterSales]&#xD;&#xA;    @FromDate DATE,&#xD;&#xA;    @ToDate DATE,&#xD;&#xA;    @PaymentType VARCHAR(50),&#xD;&#xA;    @ProductType VARCHAR(50),&#xD;&#xA;    @ProductName VARCHAR(50),&#xD;&#xA;    @BatchCode VARCHAR(50),&#xD;&#xA;    @ProductUnitValue VARCHAR(50),&#xD;&#xA;    @ProductUnit VARCHAR(50),&#xD;&#xA;    @FinancialType VARCHAR(50),&#xD;&#xA;    @PageNumber INT,&#xD;&#xA;    @PageSize INT&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[FinancialCalculations]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SELECT 
+        SUM(s.ProductExpenses) AS TotalProductExpenses,
+        SUM(s.TotalAmount) AS TotalAmount,
+        SUM(s.TotalAmount) - SUM(s.ProductExpenses) AS TotalNetAmount
+    FROM 
+        [dbo].[Sales] s
+    WHERE
+          s.SaleDate BETWEEN @FromDate AND @ToDate
+            AND (@PaymentType = 'All' OR s.PaymentType = @PaymentType)
+            AND (@ProductType = 'All' OR s.ProductType = @ProductType)
+            AND (@ProductName = 'All' OR s.ProductName = @ProductName)
+            AND (@BatchCode = 'All' OR s.BatchCode = @BatchCode)
+            AND (
+                @ProductUnitValue = 'All' 
+                OR @ProductUnitValue IS NULL
+                OR CHARINDEX(@ProductUnitValue, s.UnitValue) > 0
+            )
+            AND (
+                @ProductUnit = 'All' 
+                OR @ProductUnit IS NULL
+                OR CHARINDEX(@ProductUnit, s.Unit) > 0
+            )
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductExpenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@FromDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@ToDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@ProductUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FinancialCalculations].[@ProductUnit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Unit]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@FromDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@ToDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@PaymentType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@ProductName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@ProductUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FinancialCalculations].[@ProductUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="1217" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[FinancialCalculations]&#xD;&#xA;    @FromDate DATE,&#xD;&#xA;    @ToDate DATE,&#xD;&#xA;    @PaymentType VARCHAR(50),&#xD;&#xA;    @ProductType VARCHAR(50),&#xD;&#xA;    @ProductName VARCHAR(50),&#xD;&#xA;    @BatchCode VARCHAR(50),&#xD;&#xA;    @ProductUnitValue VARCHAR(50),&#xD;&#xA;    @ProductUnit VARCHAR(50)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[FindAccountById]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SELECT [U].[User_Id], 
+           [U].[FirstName], 
+           [U].[LastName], 
+           [U].[UserName], 
+           [U].[Email], 
+           [U].[FirstName] + ' ' + [U].[UserName] AS FullName,
+           [R].[Role_Name] AS Role, 
+           [U].[Password] 
+    FROM [dbo].[Users] AS U
+    JOIN [dbo].[UserRoles] AS UR ON UR.User_Id = U.User_Id
+    JOIN [dbo].[Roles] AS R ON UR.Role_Id = R.Role_Id
+    WHERE U.User_Id = @User_Id
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FindAccountById].[@User_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FindAccountById].[@User_Id]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="523" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[FindAccountById]&#xD;&#xA;    @User_Id int&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[FindProductById]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        [Id] as ProductId, 
+        [Name] as ProductName, 
+        [Type] as ProductType, 
+        [BatchCode], 
+        [Unit], 
+        [Quantity], 
+        [UnitValue], 
+        [Price],
+        [Expenses],
+        [CreatedDate],
+        [ExpirationDate],
+        [SoldProducts]
+    FROM [dbo].[Products]
+    WHERE Id = @ProductId;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[SoldProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[FindProductById].[@ProductId]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[FindProductById].[@ProductId]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="463" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[FindProductById]&#xD;&#xA;    @ProductId INT&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlForeignKeyConstraint" Name="[dbo].[FK_ProductNameList_ProductTypeList_Id]">
+			<Relationship Name="Columns">
+				<Entry>
+					<References Name="[dbo].[ProductNameList].[TypeId]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[ProductNameList]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignColumns">
+				<Entry>
+					<References Name="[dbo].[ProductTypeList].[Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignTable">
+				<Entry>
+					<References Name="[dbo].[ProductTypeList]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="13" />
+		</Element>
+		<Element Type="SqlForeignKeyConstraint" Name="[dbo].[FK_UserRoles_Roles_Role_Id]">
+			<Relationship Name="Columns">
+				<Entry>
+					<References Name="[dbo].[UserRoles].[Role_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignColumns">
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignTable">
+				<Entry>
+					<References Name="[dbo].[Roles]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="14" />
+		</Element>
+		<Element Type="SqlForeignKeyConstraint" Name="[dbo].[FK_UserRoles_Users_User_Id]">
+			<Relationship Name="Columns">
+				<Entry>
+					<References Name="[dbo].[UserRoles].[User_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignColumns">
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="ForeignTable">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="15" />
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[GetAdminEmail]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        u.Email AS Email
+    FROM 
+        Users u
+    INNER JOIN 
+        UserRoles ur ON u.User_Id = ur.User_Id
+    INNER JOIN 
+        Roles r ON ur.Role_Id = r.Role_Id
+    WHERE 
+        r.Role_Name = 'Admin';
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Name]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="314" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[GetAdminEmail]&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[GetExpiredProducts]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        [Id] AS ProductId, 
+        [Name] AS ProductName, 
+        [Type] AS ProductType, 
+        [BatchCode], 
+        [Unit], 
+        [Quantity], 
+        [UnitValue], 
+        [Price],
+        [Expenses],
+        [CreatedDate],
+        [ExpirationDate],
+        [AlcoholPercentage],
+        [SoldProducts], 
+        FORMAT(CreatedDate, 'MMMM yyyy') AS Month
+    FROM [dbo].[ExpiredProducts];
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[AlcoholPercentage]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ExpiredProducts].[SoldProducts]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="510" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[GetExpiredProducts]&#xD;&#xA;&#x9;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[GetProducts]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    SELECT 
+        [Id] AS ProductId, 
+        [Name] AS ProductName, 
+        [Type] AS ProductType, 
+        [BatchCode], 
+        [Unit], 
+        [Quantity], 
+        [UnitValue], 
+        [Price],
+        [Expenses],
+        [CreatedDate],
+        [ExpirationDate],
+        [AlcoholPercentage],
+        [SoldProducts], 
+        FORMAT(CreatedDate, 'MMMM yyyy') AS Month
+    FROM [dbo].[Products];
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[CreatedDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[ExpirationDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[AlcoholPercentage]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[SoldProducts]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="495" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[GetProducts]&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[GetSummarySales]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SELECT 
+        MOP.MOPName AS PaymentType, 
+        SUM(S.TotalAmount) AS TotalAmount,
+        (SELECT SUM(TotalAmount) FROM [dbo].[Sales]) AS OverallTotal
+    FROM 
+        [dbo].[ModeOfPaymentLists] MOP
+    LEFT JOIN 
+        [dbo].[Sales] S ON MOP.MOPName = S.PaymentType
+    GROUP BY 
+        MOP.MOPName;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[ModeOfPaymentLists]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ModeOfPaymentLists].[MOPName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ModeOfPaymentLists].[MOPName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="382" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[GetSummarySales]&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[InsertOrder]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    DECLARE @AdditionalProductType NVARCHAR(100);
+    DECLARE @ProductExpenses DECIMAL(18, 2);
+    DECLARE @AdditionalExpenses DECIMAL(18, 2) = 0;
+    DECLARE @TotalProductExpenses DECIMAL(18, 2);
+    DECLARE @TotalAdditionalExpenses DECIMAL(18, 2);
+    DECLARE @CurrentDateTime DATETIME;
+
+    SET @CurrentDateTime = DATEADD(HOUR, 8, SYSUTCDATETIME());
+
+    BEGIN TRANSACTION;
+
+    BEGIN TRY
+        SELECT @ProductExpenses = Expenses
+        FROM Products
+        WHERE [Name] = @ProductVariant
+          AND [BatchCode] = @BatchCode
+          AND [Type] = @ProductType
+          AND [Unit] = @ProductUnit
+          AND [UnitValue] = @ProductUnitValue;
+
+        IF @ProductExpenses IS NULL
+            THROW 50002, 'Product expenses not found for main product.', 1;
+
+        IF @Additional IS NOT NULL AND @Additional != 'none'
+        BEGIN
+            SELECT @AdditionalExpenses = Expenses, @AdditionalProductType = [Type]
+            FROM Products
+            WHERE [Name] = @Additional
+              AND [BatchCode] = @AdditionalBatchCode
+              AND [Unit] = @AdditionalUnit
+              AND [UnitValue] = @AdditionalUnitValue;
+
+            IF @AdditionalExpenses IS NULL
+                THROW 50003, 'Product expenses not found for additional product.', 1;
+        END
+
+        SET @TotalProductExpenses = @ProductExpenses * @ProductQuantity;
+
+        IF @Additional IS NOT NULL AND @Additional != 'none'
+        BEGIN
+            SET @TotalAdditionalExpenses = @AdditionalExpenses * @AdditionalQuantity;
+        END
+
+        INSERT INTO Sales (CustomerName, OrderNumber, ProductType, BatchCode, Unit, UnitValue, 
+                           ProductExpenses, Quantity, PaymentType, SaleDate, 
+                           TotalAmount, ProductName)
+        VALUES (@CustomerName, @OrderNumber, @ProductType, @BatchCode, @ProductUnit, @ProductUnitValue, 
+                @TotalProductExpenses, @ProductQuantity, @ModePayment, 
+                @CurrentDateTime, @ProductPrice * @ProductQuantity, @ProductVariant);
+
+        IF @Additional IS NOT NULL AND @Additional != 'none'
+        BEGIN
+            INSERT INTO Sales (CustomerName, OrderNumber, ProductType, BatchCode, Unit, UnitValue, 
+                               ProductExpenses, Quantity, PaymentType, SaleDate, 
+                               TotalAmount, ProductName)
+            VALUES (@CustomerName, @OrderNumber, @AdditionalProductType, @AdditionalBatchCode, @AdditionalUnit, @AdditionalUnitValue, 
+                    @TotalAdditionalExpenses, @AdditionalQuantity, @ModePayment, 
+                    @CurrentDateTime, @AdditionalProductPrice * @AdditionalQuantity, @Additional);
+        END
+
+        UPDATE Products
+        SET Quantity = Quantity - @ProductQuantity,
+            SoldProducts = SoldProducts + @ProductQuantity
+        WHERE [Name] = @ProductVariant
+          AND [Type] = @ProductType
+          AND [BatchCode] = @BatchCode
+          AND [Unit] = @ProductUnit
+          AND [UnitValue] = @ProductUnitValue
+          AND Quantity >= @ProductQuantity;
+
+        IF @Additional IS NOT NULL AND @Additional != 'none'
+        BEGIN
+            UPDATE Products
+            SET Quantity = Quantity - @AdditionalQuantity,
+                SoldProducts = SoldProducts + @AdditionalQuantity
+            WHERE [Name] = @Additional
+              AND [BatchCode] = @AdditionalBatchCode
+              AND [Unit] = @AdditionalUnit
+              AND [UnitValue] = @AdditionalUnitValue
+              AND Quantity >= @AdditionalQuantity;
+        END
+
+        COMMIT TRANSACTION;
+    END TRY
+    BEGIN CATCH
+        ROLLBACK TRANSACTION;
+        THROW;
+    END CATCH;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[decimal]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[decimal]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[decimal]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[decimal]" />
+				</Entry>
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[datetime]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductVariant]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Type]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductUnit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@Additional]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@AdditionalBatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@AdditionalUnit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@AdditionalUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductQuantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@AdditionalQuantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[OrderNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductExpenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@OrderNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ModePayment]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@ProductPrice]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertOrder].[@AdditionalProductPrice]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[SoldProducts]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@CustomerName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@OrderNumber]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductVariant]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductQuantity]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@Additional]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@AdditionalBatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@AdditionalUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@AdditionalUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@AdditionalQuantity]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ProductPrice]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@AdditionalProductPrice]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertOrder].[@ModePayment]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="4325" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[InsertOrder]&#xD;&#xA;    @CustomerName NVARCHAR(100),&#xD;&#xA;    @OrderNumber INT,&#xD;&#xA;    @ProductType NVARCHAR(100),&#xD;&#xA;    @ProductVariant NVARCHAR(100),&#xD;&#xA;    @BatchCode NVARCHAR(100),&#xD;&#xA;    @ProductUnit NVARCHAR(100),&#xD;&#xA;    @ProductUnitValue NVARCHAR(100),&#xD;&#xA;    @ProductQuantity INT,&#xD;&#xA;    @Additional NVARCHAR(100),&#xD;&#xA;    @AdditionalBatchCode NVARCHAR(100),&#xD;&#xA;    @AdditionalUnit NVARCHAR(100),&#xD;&#xA;    @AdditionalUnitValue NVARCHAR(100),&#xD;&#xA;    @AdditionalQuantity INT,&#xD;&#xA;    @ProductPrice DECIMAL(10, 2),&#xD;&#xA;    @AdditionalProductPrice DECIMAL(10, 2),&#xD;&#xA;    @ModePayment NVARCHAR(50)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[InsertUserLogs]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    DECLARE @CurrentDateTime DATETIME;
+
+    SET @CurrentDateTime = DATEADD(HOUR, 8, SYSUTCDATETIME());
+
+    INSERT INTO LoginRecords ([Role], FirstName, LastName, UserName, Email, [Date])
+    VALUES (@Role, @FirstName, @LastName, @UserName, @Email, @CurrentDateTime);
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[datetime]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[Role]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[LoginRecords].[Date]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertUserLogs].[@Role]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertUserLogs].[@FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertUserLogs].[@LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertUserLogs].[@UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[InsertUserLogs].[@Email]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertUserLogs].[@Role]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertUserLogs].[@FirstName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertUserLogs].[@LastName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertUserLogs].[@UserName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[InsertUserLogs].[@Email]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="465" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[InsertUserLogs]&#xD;&#xA;    @Role VARCHAR(50),&#xD;&#xA;    @FirstName VARCHAR(50),&#xD;&#xA;    @LastName VARCHAR(50),&#xD;&#xA;    @UserName VARCHAR(100),&#xD;&#xA;    @Email VARCHAR(100)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[Login]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SELECT [U].[User_Id], 
+           [U].[FirstName], 
+           [U].[LastName], 
+           [U].[UserName], 
+           [U].[Email], 
+           [U].[FirstName] + ' ' + [U].[UserName] AS FullName,
+           [R].[Role_Name] AS Role 
+    FROM [dbo].[Users] AS U
+    JOIN [dbo].[UserRoles] AS UR ON UR.User_Id = U.User_Id
+    JOIN [dbo].[Roles] AS R ON UR.Role_Id = R.Role_Id
+    WHERE (U.Email = @UserNameOrEmail OR U.UserName = @UserNameOrEmail)  
+    AND U.Password = @Password;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UserRoles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Roles].[Role_Name]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Login].[@UserNameOrEmail]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Login].[@Password]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[Login].[@UserNameOrEmail]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="IsMax" Value="True" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[Login].[@Password]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="608" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[Login]&#xD;&#xA;    @UserNameOrEmail NVARCHAR(MAX),&#xD;&#xA;    @Password NVARCHAR(100)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[LoginRecords]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[Log_Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="3" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[Role]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[FirstName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[LastName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[UserName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[Email]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[LoginRecords].[Date]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[ModeOfPaymentLists]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ModeOfPaymentLists].[ModeOfPaymenId]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="12" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ModeOfPaymentLists].[MOPName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="150" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[PaginatedDataFilterSales]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    IF @FromDate IS NULL OR @ToDate IS NULL
+    BEGIN
+        SET @FromDate = DATEADD(MONTH, -3, GETDATE());
+        SET @ToDate = GETDATE();
+    END;
+
+    BEGIN
+        SELECT 
+            s.CustomerName,
+            s.OrderNumber,
+            s.ProductName,
+            s.ProductType,
+            s.BatchCode,
+            s.UnitValue + ' ' + s.Unit AS UnitNameAndValue,
+            s.Quantity,
+            s.PaymentType,
+            s.SaleDate,
+            s.ProductExpenses,
+            (s.TotalAmount - s.ProductExpenses) AS Net,
+            s.TotalAmount
+        FROM 
+            Sales s
+        WHERE 
+             s.SaleDate BETWEEN @FromDate AND @ToDate
+            AND (@PaymentType = 'All' OR s.PaymentType = @PaymentType)
+            AND (@ProductType = 'All' OR s.ProductType = @ProductType)
+            AND (@ProductName = 'All' OR s.ProductName = @ProductName)
+            AND (@BatchCode = 'All' OR s.BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS = @BatchCode COLLATE SQL_Latin1_General_CP1_CI_AS)
+            AND (
+                @ProductUnitValue = 'All' 
+                OR @ProductUnitValue IS NULL
+                OR CHARINDEX(@ProductUnitValue, s.UnitValue) > 0
+            )
+            AND (
+                @ProductUnit = 'All' 
+                OR @ProductUnit IS NULL
+                OR CHARINDEX(@ProductUnit, s.Unit) > 0
+            )
+            AND (@CustomerName IS NULL OR s.CustomerName LIKE '%' + @CustomerName + '%')
+        ORDER BY 
+            s.SaleDate
+        OFFSET (@PageNumber - 1) * @PageSize ROWS
+        FETCH NEXT @PageSize ROWS ONLY;
+    END;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@FromDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@ToDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[OrderNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[UnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Unit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[SaleDate]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[ProductExpenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Sales].[TotalAmount]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@PaymentType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@ProductType]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@ProductName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@BatchCode]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@ProductUnitValue]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@ProductUnit]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@CustomerName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@PageNumber]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[PaginatedDataFilterSales].[@PageSize]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@FromDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@ToDate]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@PaymentType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@ProductType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@ProductName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@BatchCode]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@ProductUnitValue]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@ProductUnit]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@FinancialType]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@PageNumber]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@PageSize]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[PaginatedDataFilterSales].[@CustomerName]">
+						<Property Name="DefaultExpressionScript">
+							<Value><![CDATA[NULL]]></Value>
+						</Property>
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="2068" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[PaginatedDataFilterSales]&#xD;&#xA;&#x9; @FromDate DATE,&#xD;&#xA;    @ToDate DATE,&#xD;&#xA;    @PaymentType VARCHAR(50),&#xD;&#xA;    @ProductType VARCHAR(50),&#xD;&#xA;    @ProductName VARCHAR(50),&#xD;&#xA;    @BatchCode VARCHAR(50),&#xD;&#xA;    @ProductUnitValue VARCHAR(50),&#xD;&#xA;    @ProductUnit VARCHAR(50),&#xD;&#xA;    @FinancialType VARCHAR(50),&#xD;&#xA;    @PageNumber INT,&#xD;&#xA;    @PageSize INT,&#xD;&#xA;    @CustomerName VARCHAR(100) = NULL&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlPrimaryKeyConstraint" Name="[dbo].[PK_ProductUnit]">
+			<Relationship Name="ColumnSpecifications">
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[UserRoles].[User_Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlIndexedColumnSpecification">
+						<Relationship Name="Column">
+							<Entry>
+								<References Name="[dbo].[UserRoles].[Role_Id]" />
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="DefiningTable">
+				<Entry>
+					<References Name="[dbo].[UserRoles]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SqlInlineConstraintAnnotation" Disambiguator="16" />
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[ProductNameList]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductNameList].[Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="10" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductNameList].[Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductNameList].[TypeId]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<AttachedAnnotation Disambiguator="13" />
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[Products]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="9" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Type]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Unit]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Quantity]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[UnitValue]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="20" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Price]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Expenses]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="18" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[SoldProducts]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[Month]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[CreatedDate]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[BatchCode]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="IsMax" Value="True" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[DateAndTime]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[ExpirationDate]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[datetime]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Products].[AlcoholPercentage]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[ProductTypeList]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductTypeList].[Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="8" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductTypeList].[Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[ProductUnitList]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductUnitList].[Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="7" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[ProductUnitList].[Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[ResetPassword]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+SET NOCOUNT ON;
+
+    UPDATE Users
+    SET 
+	Password = @Password
+	WHERE Email = @Email
+	
+	END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ResetPassword].[@Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[ResetPassword].[@Email]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[ResetPassword].[@Password]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[ResetPassword].[@Email]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="200" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[ResetPassword]&#xD;&#xA;&#x9;@Password VARCHAR(100),&#xD;&#xA;&#x9;@Email VARCHAR(100)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[Roles]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Roles].[Role_Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="4" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Roles].[Role_Name]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[Sales]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[SaleId]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="6" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[OrderNumber]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[CustomerName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[Unit]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[UnitValue]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[Quantity]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[PaymentType]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[SaleDate]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[date]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[TotalAmount]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[ProductType]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[ProductName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[ProductExpenses]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="18" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Sales].[BatchCode]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="IsMax" Value="True" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[UpdateAdminInfo]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    UPDATE Users
+    SET 
+        FirstName = @FirstName,
+        LastName = @LastName,
+        UserName = @UserName,
+        Email = @Email,
+        Password = @Password
+    WHERE User_Id = @User_Id;
+
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateAdminInfo].[@User_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@User_Id]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@FirstName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@LastName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@UserName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@Email]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="150" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateAdminInfo].[@Password]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="450" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[UpdateAdminInfo]&#xD;&#xA;    @User_Id INT,&#xD;&#xA;    @FirstName VARCHAR(50),&#xD;&#xA;    @LastName VARCHAR(50),&#xD;&#xA;    @UserName VARCHAR(100),&#xD;&#xA;    @Email VARCHAR(150),&#xD;&#xA;    @Password VARCHAR(100)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[UpdateProduct]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    UPDATE [dbo].[Products]
+    SET 
+        Quantity = @Quantity,   
+        Price = @Price,
+        Expenses = @Expenses
+    WHERE [Id] = @ProductId;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Products]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateProduct].[@Quantity]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateProduct].[@Price]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateProduct].[@Expenses]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Products].[Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateProduct].[@ProductId]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateProduct].[@ProductId]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateProduct].[@Quantity]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateProduct].[@Price]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateProduct].[@Expenses]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Scale" Value="2" />
+									<Property Name="Precision" Value="10" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[decimal]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="335" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[UpdateProduct]&#xD;&#xA;    @ProductId INT,&#xD;&#xA;    @Quantity INT,&#xD;&#xA;    @Price DECIMAL(10, 2),&#xD;&#xA;    @Expenses DECIMAL(10, 2)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlProcedure" Name="[dbo].[UpdateUserInfo]">
+			<Property Name="BodyScript">
+				<Value><![CDATA[
+BEGIN
+    SET NOCOUNT ON;
+
+    UPDATE Users
+    SET 
+        FirstName = @FirstName,
+        LastName = @LastName,
+        UserName = @UserName,
+        Email = @Email,
+        Password = @Password
+    WHERE User_Id = @User_Id;
+END;]]></Value>
+			</Property>
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="BodyDependencies">
+				<Entry>
+					<References Name="[dbo].[Users]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@FirstName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@LastName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@UserName]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@Email]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@Password]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[Users].[User_Id]" />
+				</Entry>
+				<Entry>
+					<References Name="[dbo].[UpdateUserInfo].[@User_Id]" />
+				</Entry>
+			</Relationship>
+			<Relationship Name="Parameters">
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@User_Id]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@FirstName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@LastName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@UserName]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@Email]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSubroutineParameter" Name="[dbo].[UpdateUserInfo].[@Password]">
+						<Relationship Name="Type">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="255" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[nvarchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<Annotation Type="SysCommentsObjectAnnotation">
+				<Property Name="Length" Value="449" />
+				<Property Name="StartLine" Value="1" />
+				<Property Name="StartColumn" Value="1" />
+				<Property Name="HeaderContents" Value="CREATE PROCEDURE [dbo].[UpdateUserInfo]&#xD;&#xA;&#x9;@User_Id INT,&#xD;&#xA;    @FirstName NVARCHAR(50),&#xD;&#xA;    @LastName NVARCHAR(50),&#xD;&#xA;    @UserName NVARCHAR(100),&#xD;&#xA;    @Email NVARCHAR(100),&#xD;&#xA;    @Password NVARCHAR(255)&#xD;&#xA;AS" />
+			</Annotation>
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[UserRoles]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[UserRoles].[User_Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[UserRoles].[Role_Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+			<AttachedAnnotation Disambiguator="16" />
+			<AttachedAnnotation Disambiguator="15" />
+			<AttachedAnnotation Disambiguator="14" />
+		</Element>
+		<Element Type="SqlTable" Name="[dbo].[Users]">
+			<Property Name="IsAnsiNullsOn" Value="True" />
+			<Relationship Name="Columns">
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[User_Id]">
+						<Property Name="IsNullable" Value="False" />
+						<Property Name="IsIdentity" Value="True" />
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[int]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+						<AttachedAnnotation Disambiguator="5" />
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[UserName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[FirstName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[LastName]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="50" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[Email]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="150" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+				<Entry>
+					<Element Type="SqlSimpleColumn" Name="[dbo].[Users].[Password]">
+						<Relationship Name="TypeSpecifier">
+							<Entry>
+								<Element Type="SqlTypeSpecifier">
+									<Property Name="Length" Value="100" />
+									<Relationship Name="Type">
+										<Entry>
+											<References ExternalSource="BuiltIns" Name="[varchar]" />
+										</Entry>
+									</Relationship>
+								</Element>
+							</Entry>
+						</Relationship>
+					</Element>
+				</Entry>
+			</Relationship>
+			<Relationship Name="Schema">
+				<Entry>
+					<References ExternalSource="BuiltIns" Name="[dbo]" />
+				</Entry>
+			</Relationship>
+		</Element>
+	</Model>
+</DataSchemaModel>

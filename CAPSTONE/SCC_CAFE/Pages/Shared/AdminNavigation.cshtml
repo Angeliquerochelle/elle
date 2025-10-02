@@ -1,0 +1,27 @@
+﻿@{
+    var roleClaim = User.FindFirst(System.Security.Claims.ClaimTypes.Role)?.Value;
+}
+
+@if (!string.IsNullOrEmpty(roleClaim))
+{
+    if (roleClaim == "Admin")
+    {
+        <li>
+            <a href="/UsersLogs">
+                <i class="bx bx-history"></i>
+                <span class="links_name">Users Logs</span>
+            </a>
+            <span class="tooltip">Users Logs</span>
+        </li>
+
+        <li>
+            <a href="AccountSettings">
+                <i class="bx bxs-user-account"></i>
+                <span class="links_name">Account Settings</span>
+            </a>
+            <span class="tooltip">Account Settings</span>
+        </li>
+    }
+   
+}
+

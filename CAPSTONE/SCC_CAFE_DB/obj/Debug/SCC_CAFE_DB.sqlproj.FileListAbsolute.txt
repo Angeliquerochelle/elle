@@ -1,0 +1,48 @@
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\Model.xml
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\refactor.xml
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\postdeploy.sql
+S:\Capstone 101\Capstone System\CAPSTONE\SCC_CAFE_DB\obj\Debug\predeploy.sql
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Capstone developing\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\update capstone sysem\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\update capstone sysem\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\Model.xml
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\refactor.xml
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\postdeploy.sql
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\predeploy.sql
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dacpac
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\bin\Debug\SCC_CAFE_DB.pdb
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.sqlproj.AssemblyReference.cache
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\Model.xml
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\refactor.xml
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\postdeploy.sql
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\predeploy.sql
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.dll
+S:\Capstone 101\Final-Capstone102\CAPSTONE\SCC_CAFE_DB\obj\Debug\SCC_CAFE_DB.pdb

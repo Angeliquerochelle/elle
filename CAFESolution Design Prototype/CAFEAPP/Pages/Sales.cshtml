@@ -1,0 +1,415 @@
+﻿@page
+@model CAFEAPP.Pages.SalesModel
+@{
+    ViewData["Title"] = "Sales page";
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        .card {
+            margin-bottom: 20px;
+        }
+
+        button {
+            background-color: #4CAF50;
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+            button:hover {
+                background-color: #45a049;
+            }
+
+        select {
+            border: none;
+            padding: 5px;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        label {
+            margin-right: 10px;
+        }
+
+        h2.sales-title {
+            text-align: left;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            padding-left: 15px;
+        }
+
+        .filter-container {
+            margin-top: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .filter-container > div {
+            display: flex;
+            align-items: center;
+        }
+
+        .filter-container > div > label {
+            margin-right: 10px;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 class="sales-title">Sales</h2>
+    <div class="container">
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Cash Sales</h5>
+                        <p class="card-text">Total Sales: ₱1000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Salary Deduction Sales</h5>
+                        <p class="card-text">Total Sales: ₱500</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">DR Sales</h5>
+                        <p class="card-text">Total Sales: ₱2000</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Overall Total</h5>
+                        <p class="card-text">Total Sales: ₱3500</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div>Total Income: <span id="totalIncome">0</span></div>
+
+    <div class="filter-container">
+        <div>
+            <label for="paymentType">Type of Payment:</label>
+            <select id="paymentType">
+                <option value="all">All</option>
+                <option value="cash">Cash</option>
+                <option value="sd">Salary Deduction</option>
+                <option value="dr">DR</option>
+            </select>
+        </div>
+        <div>
+            <label for="productType">Type of Product:</label>
+            <select id="productType" onchange="populateProductOptions()">
+                <option value="all">All</option>
+                <option value="juice">Juice</option>
+                <option value="wine">Wine</option>
+            </select>
+            <select id="productOptions" name="productOptions">
+                <option value="all">All</option>
+            </select>
+        </div>
+        <div>
+            <label for="financials">Financials:</label> 
+            <select id="financials">
+                <option value="gross">Gross</option>
+                <option value="net">Net</option>
+                <option value="expenses">Expenses</option>
+            </select>
+        </div>
+        <div>
+            <label for="fromDate">From:</label>
+            <input type="date" id="fromDate" name="fromDate">
+            <label for="toDate">To:</label>
+            <input type="date" id="toDate" name="toDate">
+        </div>
+    </div>
+    <br/>
+    <div>
+            <button>Filter</button>
+            <button style="float: right; margin-right: 10px;">Export</button>
+        </div>
+    <canvas id="productSalesChart" width="400" height="200"></canvas>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Order #</th>
+                <th>Customer Name</th>
+                <th>Product</th>
+                <th>Type</th>
+                <th>Unit</th>
+                <th>Additional</th>
+                <th>Discount</th> 
+                <th>Quantity</th>
+                <th>Payment Type</th>
+                <th>Date</th>
+                <th>Total Amount (₱)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>John Doe</td>
+                <td>Lemonade</td>
+                <td>Juice</td>
+                <td>250ml</td>
+                <td>None</td>
+                <td>10%</td> 
+                <td>10</td>
+                <td>Cash</td>
+                <td>2024-04-07</td>
+                <td>588</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Jane Smith</td>
+                <td>Calamansi</td>
+                <td>Juice</td>
+                <td>250ml</td>
+                <td>Bags</td>
+                <td>5%</td> 
+                <td>25</td>
+                <td>Salary Deduction</td>
+                <td>2024-04-06</td>
+                <td>500</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Michael Johnson</td>
+                <td>Passion Fruit</td>
+                <td>Wine</td>
+                <td>10% alcohol</td>
+                <td>None</td>
+                <td>15%</td> 
+                <td>3</td>
+                <td>DR</td>
+                <td>2024-04-05</td>
+                <td>192</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Alice Lee</td>
+                <td>Calamansi</td>
+                <td>Juice</td>
+                <td>250ml</td>
+                <td>None</td>
+                <td>8%</td> 
+                <td>5</td>
+                <td>Cash</td>
+                <td>2024-04-04</td>
+                <td>290</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td>Robert Brown</td>
+                <td>Lemonade</td>
+                <td>Juice</td>
+                <td>250ml</td>
+                <td>Bags</td>
+                <td>20%</td> 
+                <td>20</td>
+                <td>DR</td>
+                <td>2024-04-03</td>
+                <td>1290</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td>Sarah Green</td>
+                <td>Mulberry</td>
+                <td>Wine</td>
+                <td>10% alcohol</td>
+                <td>None</td>
+                <td>12%</td> 
+                <td>2</td>
+                <td>Cash</td>
+                <td>2024-04-02</td>
+                <td>116</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td>David Johnson</td>
+                <td>Blue Ternate</td>
+                <td>Juice</td>
+                <td>250ml</td>
+                <td>None</td>
+                <td>8%</td> 
+                <td>8</td>
+                <td>DR</td>
+                <td>2024-04-01</td>
+                <td>516</td>
+            </tr>
+
+        </tbody>
+    </table>
+
+
+    <div class="pagination">
+    <button>Previous</button>
+    <button style ="margin-left: auto;">Next</button>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        var productSalesData = {
+            labels: ['Feb', 'Mar', 'Apr', 'May'],
+            lemonadeSales: [60, 270, 100, 150],
+            blueTernateSales: [70, 270, 100, 150],
+            calamansiSales: [70, 260, 150, 100],
+            mulberrySales: [270, 100, 70, 150],
+            calabashWineSales: [260, 150, 60, 100],
+            passionFruitSales: [270, 150, 70, 100]
+        };
+
+        var productSalesChart = new Chart(document.getElementById('productSalesChart').getContext('2d'), {
+            type: 'bar',
+            data: {
+                labels: productSalesData.labels,
+                datasets: [{
+                    label: 'Lemonade',
+                    data: productSalesData.lemonadeSales,
+                    backgroundColor: 'rgba(255, 99, 132, 0.2)',
+                    borderColor: 'rgba(255, 99, 132, 1)',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Blue Ternate',
+                    data: productSalesData.blueTernateSales,
+                    backgroundColor: 'rgba(54, 162, 235, 0.2)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Calamansi',
+                    data: productSalesData.calamansiSales,
+                    backgroundColor: 'rgba(255, 206, 86, 0.2)',
+                    borderColor: 'rgba(255, 206, 86, 1)',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Mulberry',
+                    data: productSalesData.mulberrySales,
+                    backgroundColor: 'rgba(75, 192, 192, 0.2)',
+                    borderColor: 'rgba(75, 192, 192, 1)',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Calabash Wine',
+                    data: productSalesData.calabashWineSales,
+                    backgroundColor: 'rgba(153, 102, 255, 0.2)',
+                    borderColor: 'rgba(153, 102, 255, 1)',
+                    borderWidth: 1
+                },
+                {
+                    label: 'Passion Fruit',
+                    data: productSalesData.passionFruitSales,
+                    backgroundColor: 'rgba(255, 159, 64, 0.2)',
+                    borderColor: 'rgba(255, 159, 64, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    yAxes: [{
+                        ticks: {
+                            beginAtZero: true
+                        }
+                    }]
+                }
+            }
+        });
+    </script>
+    <script>
+        var juiceOptions = [
+            "All",
+            "Lemonade",
+            "Calamansi",
+            "Blue Ternate"
+        ];
+
+        var wineOptions = [
+            "All",
+            "Red",
+            "White",
+            "Sparkling"
+        ];
+
+        document.addEventListener("DOMContentLoaded", function () {
+            var productTypeSelect = document.getElementById("productType");
+            var productOptionsSelect = document.getElementById("productOptions");
+
+            if (productTypeSelect.value === "all") {
+                productOptionsSelect.style.display = "none";
+            } else {
+                productOptionsSelect.style.display = "block";
+            }
+        });
+
+        function populateProductOptions() {
+            var productType = document.getElementById("productType").value;
+            var productOptionsSelect = document.getElementById("productOptions");
+
+            if (productType === "all") {
+                productOptionsSelect.style.display = "none";
+                return; 
+            } else {
+                productOptionsSelect.style.display = "block"; 
+            }
+
+            productOptionsSelect.innerHTML = "";
+
+            var options = productType === "juice" ? juiceOptions : wineOptions;
+            options.forEach(function (option) {
+                var optionElement = document.createElement("option");
+                optionElement.value = option.toLowerCase().replace(/\s/g, "-");
+                optionElement.textContent = option;
+                productOptionsSelect.appendChild(optionElement);
+            });
+        }
+
+    </script>
+
+
+</body>
+
+</html>

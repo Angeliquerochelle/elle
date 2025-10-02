@@ -1,0 +1,847 @@
+﻿@page
+@model SCC_CAFE.Pages.ProductsModel
+@{
+    ViewData["Title"] = "Products";
+    var philippineTimeZone = TimeZoneInfo.FindSystemTimeZoneById("Asia/Manila");
+    var philippineTimeNow = TimeZoneInfo.ConvertTimeFromUtc(DateTime.UtcNow, philippineTimeZone);
+
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/css/Products.css" />
+</head>
+<body>
+
+    @if (Model.NotificationAlert == false)
+    {
+        @if (Model.ExpiredProducts != null && @Model.ExpiredProducts.Any())
+        {
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Warning!</strong> Some of your products have expired:
+
+                <ul style="margin-left: 23px;">
+                    @foreach (var product in @Model.ExpiredProducts)
+                    {
+                        <li>@product.ProductName (Expired on @product.ExpirationDate?.ToShortDateString())</li>
+                    }
+                </ul>
+                <form method="post" asp-page-handler="CloseAlert">
+                    <button type="submit" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </form>
+            </div>
+        }
+    }
+
+    <div class="container">
+        <h1 class="Product-title">Products</h1>
+        <div class="row mt-6">
+            <div class="col-md-12">
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#NewProduct">New Product</button>
+            </div>
+        </div>
+
+       @if (Model?.ProductTypeGroups != null && Model.ProductTypeGroups.Any())
+{
+   @foreach (var typeGroup in Model.ProductTypeGroups
+        .Where(tg => tg.MonthGroups.Any(mg => mg.ProductList?.Any(p => p.ExpirationDate == null || p.ExpirationDate > philippineTimeNow) == true)))
+      {
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+
+                        @foreach (var monthGroup in typeGroup.MonthGroups
+                            .Where(mg => mg.ProductList?.Any(p => p.ExpirationDate == null || p.ExpirationDate > philippineTimeNow) == true))
+                        {
+                             <h3>@monthGroup.Month</h3>
+                             <h4 class="card-subtitle mb-2 text-muted">@typeGroup.ProductType</h4>  
+
+                            <table class="table">
+                                <thead>
+                                    <tr>
+                                        <th>Product</th>
+                                        <th>Batch Code</th>
+                                        <th>Unit</th>
+                                        <th>Quantity</th>
+                                        <th>Products Sold</th>
+                                        <th>Expenses</th>
+                                        <th>Price</th>
+                                        <th>Created Date</th>
+                                        @if (monthGroup.ProductList?.Any(p => p.ExpirationDate != null) == true)
+                                            {
+                                             <th>Expiration Date</th>
+                                            }
+                                        @if (monthGroup.ProductList?.Any(p => p.AlcoholPercentage != null) == true)
+                                            {
+                                               <th>Alcohol Percentage</th>
+                                            }
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                   
+                                    @if (monthGroup.ProductList != null)
+                                    {
+                                           @foreach (var product in monthGroup.ProductList.Where(p => p.ExpirationDate == null || p.ExpirationDate > philippineTimeNow))
+                                           {
+                                                    <tr>
+                                                        <td>@product.ProductName</td>
+                                                        <td>@product.BatchCode</td>
+                                                        <td>@product.UnitValue&nbsp;@product.Unit</td>
+                                                        <td>@product.Quantity</td>
+                                                        <td>@product.SoldProducts</td>
+                                                        <td>₱@product.Expenses.ToString("N2")</td>
+                                                        <td>₱@product.Price.ToString("N2")</td>
+                                                        <td>@product.CreatedDate.ToString("d")</td>
+                                                        @if (monthGroup.ProductList?.Any(p => p.ExpirationDate != null) == true)
+                                                        {
+                                                            @if (product.ExpirationDate != null)
+                                                            {
+                                                                <td>@product.ExpirationDate?.ToString("d")</td>
+                                                            }
+                                                            else
+                                                            {
+                                                                <td>N/A</td>
+                                                            }
+                                                        }
+                                                        @if (monthGroup.ProductList?.Any(p => p.AlcoholPercentage != null) == true)
+                                                        {
+                                                            @if (product.AlcoholPercentage != null)
+                                                            {
+                                                                <td>@product.AlcoholPercentage</td>
+                                                            }else{
+                                                                <td>N/A</td>
+                                                            }
+                                                        }
+                                                        <td>
+                                                            <form asp-page-handler="DeleteProduct" asp-route-productId="@product.ProductId" method="post">
+                                                                <button type="button" class="btn btn-secondary" onclick="loadProduct(@product.ProductId)" data-bs-toggle="modal" data-bs-target="#Restock">Edit</button>
+                                                                <button type="submit" onclick="confirmDelete(event)" class="btn btn-danger">Delete</button>
+                                                            </form>
+                                                        </td>
+                                                    </tr>
+                                           }
+                                    }
+                                </tbody>
+                            </table>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+}
+        else
+        {
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="card">
+                        <div class="card-body">
+
+                            <h3>@Model.currentMonth.ToString("MMMM yyyy")</h3>
+                            <h4 class="card-subtitle mb-2 text-muted">N/A</h4>
+                            <table class="table">
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Type</th>
+                                    <th>Unit</th>
+                                    <th>Quantity</th>
+                                    <th>Products Sold</th>
+                                    <th>Expenses</th>
+                                    <th>Price</th>
+                                    <th>Action</th>
+                                </tr>
+                                <tr><td colspan="6">No products available</td></tr>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+        </div>
+        
+
+       
+        <div class="modal fade" id="Restock" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="staticBackdropLabel">Edit Product</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <form id="UpdateProductForm" method="post">
+                        <div class="modal-body">
+                            <input name="Product.ProductId" type="hidden" />
+                            <div class="form-group">
+                                <label>Product Name</label>
+                                <input name="Product.ProductName" class="form-control" type="text" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label>Product Type</label>
+                                <input name="Product.ProductType" class="form-control" type="text" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label>Batch Code</label>
+                                <input name="Product.BatchCode" class="form-control" type="text" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label for="Unit"></label>
+                                <input name="Product.UnitValue" class="form-control" type="number" readonly />
+                            </div> 
+                            <div class="form-group">
+                                <label>Date Created</label>
+                                <input name="Product.CreatedDate" class="form-control" type="datetime" readonly />
+                            </div>
+                            <div class="form-group">
+                                <label>Expiration Date</label>
+                                <input name="Product.ExpirationDate" class="form-control" type="datetime" readonly />
+                            </div>
+                            <div class="form-group" id="alcoholPercentageGroup" style="display: none;">
+                                <label>Alcohol Percentage</label>
+                                <input name="Product.AlcoholPercentage" class="form-control" type="text" readonly />
+                            </div>
+                            <div class="form-group">
+                                 <label>Product Sold</label>
+                            <input name="Product.ProductSold" type="number" class="form-control" readonly />
+                            </div>
+                            
+                            <div class="form-group">
+                                <label>Quantity</label>
+                                <input name="Product.Quantity" type="number" class="form-control" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Price</label>
+                                <input name="Product.Price" type="number" class="form-control">
+                            </div> 
+                            <div class="form-group">
+                                <label>Expenses</label>
+                                <input name="Product.Expenses" type="number" class="form-control">
+                            </div>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btnCancel" data-bs-dismiss="modal">Cancel</button>
+                            <button asp-page-handler="UpdateProduct" type="submit" data-bs-dismiss="modal" class="btn btn-primary">Save</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="NewProduct" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="staticBackdropLabel">New Product</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <form id="addProductForm" method="post">
+                        <div class="modal-body">
+                            <div class="form-group-select">
+                                <label>Product Type</label>
+                                <select asp-for="Product.SelectedOptionType" class="form-select" id="mySelect" onchange="toggleInput()">
+                                    <option value="none">None</option>
+                                    @if (Model?.ProductTypeList != null && Model.ProductTypeList.Any())
+                                    {
+                                        var productTypeOptions = Model.ProductTypeList.GroupBy(p => p);
+                                        @foreach (var optionGroup in productTypeOptions)
+                                        {
+                                            <option value="@optionGroup.Key">@optionGroup.Key</option>
+                                        }
+                                    }
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div id="otherInputContainer" style="display: none;">
+                                <input asp-for="Product.OtherOptionType" type="text" class="form-control" id="otherInputOptionType" placeholder="Please specify" />
+                            </div>
+
+                            <div class="form-group">
+                                <label>Product Name</label>
+                                <select asp-for="Product.SelectedOptionName" class="form-select" id="SelectName" onchange="toggleInput()">
+                                    <option value="none">None</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div id="otherNameInputContainer" style="display: none;">
+                                <input asp-for="Product.OtherOptionName" type="text" class="form-control" id="otherInputOptionName" placeholder="Please specify" />
+                            </div>
+                           
+                            <div class="form-group">
+                                <label>Batch Code</label>
+                                <input asp-for="Product.BatchCode" type="text" class="form-control" id="batchCode" required>
+                            </div> 
+                            
+                            <div class="form-group">
+                                <label>Quantity</label>
+                                <input asp-for="Product.Quantity" type="number" class="form-control" id="quantity" min="1" required>
+                            </div>
+
+                           <div class="form-group">
+                                <label for="dateOption">Date Option</label>
+                                <select id="dateOption" asp-for="dateOption" class="form-control" onchange="toggleDateInput()">
+                                   <option value="today">Today</option>
+                                   <option value="specific">Specific Date</option>
+                                </select>
+                           </div>
+
+                           <div class="form-group" id="specificDateGroup" style="display: none;">
+                               <label>Date</label>
+                               <input type="date" id="date" asp-for="specificDate" class="form-control">
+                           </div>
+
+                           <div class="form-group" id="optionalExpirationContainer" style="display: none;">
+                               <label>
+                                  <input asp-for="IncludeExpirationDate" type="checkbox" id="optionalExpirationCheckbox">
+                                   Include Expiration Date
+                               </label>
+                           </div>
+
+                           <div class="form-group" id="expirationDateContainer" style="display: none;">
+                              <label>Expiration Date</label>
+                              <input type="date" id="expirationDate" asp-for="Product.ExpirationDate" class="form-control">
+                           </div>
+
+                            <div class="mb-3">
+                                <label for="unitSelect" class="form-label">Select Unit</label>
+                                <select asp-for="Product.SelectedOptionUnit" class="form-select" id="unitSelect" onchange="toggleInput()">
+                                    <option value="none">None</option>
+                                    @if (Model?.UnitList != null && Model.UnitList.Any())
+                                    {
+                                        var productUnitOptions = Model.UnitList.GroupBy(p => p);
+                                        @foreach (var optionGroup in productUnitOptions)
+                                        {
+                                            <option value="@optionGroup.Key">@optionGroup.Key</option>
+                                        }
+                                    }
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div class="mb-3" id="otherUnitInput" style="display: none;">
+                                <label for="otherUnit" class="form-label">Specify Other Unit</label>
+                                <input asp-for="Product.OtherOptionUnit" type="text" class="form-control" id="otherUnit" placeholder="Enter other unit name" />
+                            </div>
+
+                            <div class="mb-3" id="noneUnitInput" style="display: none;">
+                                <label for="unitValue" class="form-label">Unit Value</label>
+                                <input asp-for="Product.UnitValue" type="text" class="form-control" id="unitValue" placeholder="Enter value" />
+                            </div>
+
+                            <div class="form-group" id="optionalAlcoholContainer" style="display: none;">
+                                <label>
+                                <input asp-for="IncludeAlcoholPercentage" type="checkbox" id="optionalAlcoholCheckbox">
+                                      Include Alcohol Percentage
+                                </label>
+                            </div>
+
+                            <div class="form-group" id="alcoholPercentageContainer" style="display: none;">
+                                <label>Alcohol Percentage</label>
+                                <input type="number" id="alcoholPercentage" asp-for="Product.AlcoholPercentage" class="form-control" min="0" placeholder="Enter alcohol percentage">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Price</label>
+                                <input asp-for="Product.Price" type="number" min="0"  class="form-control" id="price">
+                            </div>
+
+                        <div class="mb-3">
+                            <label for="expensesSelect" class="form-label">Expenses Option</label>
+                            <select asp-for="Product.SelectedOptionExpensesType" class="form-select" id="expensesTypeSelect" onchange="expensesMethod()">
+                                <option value="none">None</option>
+                                <option value="perItem">Per Item</option>
+                                <option value="perBatch">Per Batch</option>
+                                <option value="monthlyTally">Monthly Tally</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group" id="expenseGroup" style="display:none;">
+                            <label id="expenseLabel">Expenses</label>
+                            <input asp-for="Product.Expenses" type="number" min="0" class="form-control" id="priceExpenses">
+                        </div>
+
+                          
+                        </div>
+
+                        <div class="modal-footer">
+                            <button type="button" class="btnCancel" data-bs-dismiss="modal">Cancel</button>
+                            <button id="addNewProduct" type="submit" class="btn btn-primary">Save</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+
+        let isProductTypeValid = false;
+        let isOtherProductTypeValid = false;
+        let isProductNameValid = false;
+        let isOtherProductNameValid = false;
+        let isBatchCodeValid = false;
+        let isQuantityValid = false;
+        let isDateOptionValid = false;
+        let isSpecificDateValid = false;
+        let isExpirationDateValid = false;
+        let isUnitValid = false;
+        let isOtherUnitValid = false;
+        let isUnitValueValid = false;
+        let isAlcoholPercentageValid = false;
+        let isPriceValid = false;
+        let isExpensesValid = false;
+
+    $('#mySelect').change(function () {
+        const productType = $(this).val();
+
+        if (productType !== 'none') {
+            isProductTypeValid = true; 
+            isOtherProductTypeValid = true; 
+        } else if(productType === 'other') {
+
+            isProductTypeValid = true; 
+        }else{
+            isProductTypeValid = false; 
+        }
+    });
+
+    $('#otherInputOptionType').on('input', function () {
+         const otherProductType = $(this).val().trim(); 
+
+         if (otherProductType !== '') {
+              isOtherProductTypeValid = true; 
+         } else {
+              isOtherProductTypeValid = false; 
+         }
+    });
+
+
+    $('#SelectName').change(function () {
+        const productName = $(this).val();
+
+        if (productName !== 'none') {
+            isProductNameValid = true; 
+            isOtherProductNameValid = true;
+        } else if(productName === 'other') {
+
+            isProductNameValid = true; 
+        }else{
+            isProductNameValid = false; 
+        }
+    });
+
+    $('#otherInputOptionName').on('input', function () {
+         const otherProductName = $(this).val().trim(); 
+
+         if (otherProductName !== '') {
+              isOtherProductNameValid = true; 
+         } else {
+              isOtherProductNameValid = false; 
+         }
+    });
+
+    $('#batchCode').on('input', function () {
+         const batchCode = $(this).val().trim(); 
+
+         if (batchCode !== '') {
+              isBatchCodeValid = true; 
+         } else {
+              isBatchCodeValid = false; 
+         }
+    });
+
+    $('#quantity').on('input', function () {
+         const quantity = $(this).val().trim(); 
+
+         if (quantity !== '') {
+              isQuantityValid = true; 
+         } else {
+              isQuantityValid = false; 
+         }
+    });
+
+     $('#date').on('input', function () {
+         const date = $(this).val().trim(); 
+
+         if (date !== '') {
+              isSpecificDateValid = true; 
+         } else {
+              isSpecificDateValid = false; 
+         }
+    });
+
+
+     $('#expirationDate').on('input', function () {
+         const expirationDate = $(this).val().trim(); 
+
+         if (expirationDate !== '') {
+              isExpirationDateValid = true; 
+         } else {
+              isExpirationDateValid = false; 
+         }
+    });
+
+
+     $('#unitSelect').change(function () {
+        const unit = $(this).val();
+
+        if (unit !== 'none') {
+            isUnitValid = true; 
+            isOtherUnitValid = true;
+        } else if(unit === 'other') {
+
+            isUnitValid = true; 
+        }else{
+            isUnitValid = false; 
+        }
+    });
+
+    $('#otherUnit').on('input', function () {
+         const otherUnit = $(this).val().trim(); 
+
+         if (otherUnit !== '') {
+              isOtherUnitValid = true; 
+         } else {
+              isOtherUnitValid = false; 
+         }
+    });
+
+    $('#unitValue').on('input', function () {
+         const unitValue = $(this).val().trim(); 
+
+         if (unitValue !== '') {
+              isUnitValueValid = true; 
+         } else {
+              isUnitValueValid = false; 
+         }
+    });
+
+    $('#alcoholPercentage').on('input', function () {
+         const alcoholPercentage = $(this).val().trim(); 
+
+         if (alcoholPercentage !== '') {
+              isAlcoholPercentageValid = true; 
+         } else {
+              isAlcoholPercentageValid = false; 
+         }
+    });
+
+    $('#price').on('input', function () {
+         const price = $(this).val().trim(); 
+
+         if (price !== '') {
+              isPriceValid = true; 
+         } else {
+              isPriceValid = false; 
+         }
+    });
+
+     $('#priceExpenses').on('input', function () {
+         const priceExpenses = $(this).val().trim(); 
+
+         if (priceExpenses !== '') {
+              isExpensesValid = true; 
+         } else {
+              isExpensesValid = false; 
+         }
+    });
+
+      function expensesMethod() {
+        const select = document.getElementById("expensesTypeSelect");
+        const selectedValue = select.value;
+        const expenseGroup = document.getElementById("expenseGroup");
+        const expenseLabel = document.getElementById("expenseLabel");
+
+        if (selectedValue === "perItem") {
+            expenseLabel.textContent = "Expenses Per Item";
+            expenseGroup.style.display = "block";
+        } else if (selectedValue === "perBatch") {
+            expenseLabel.textContent = "Expenses Per Batch";
+            expenseGroup.style.display = "block";
+        } else {
+            expenseGroup.style.display = "none";
+        }
+    }
+
+function validateForm() {
+    console.log('Validation Status:');
+    console.log('isProductTypeValid:', isProductTypeValid);
+    console.log('isOtherProductTypeValid:', isOtherProductTypeValid);
+    console.log('isProductNameValid:', isProductNameValid);
+    console.log('isOtherProductNameValid:', isOtherProductNameValid);
+    console.log('isBatchCodeValid:', isBatchCodeValid);
+    console.log('isQuantityValid:', isQuantityValid);
+    console.log('isDateOptionValid:', isDateOptionValid);
+    console.log('isSpecificDateValid:', isSpecificDateValid);
+    console.log('isExpirationDateValid:', isExpirationDateValid);
+    console.log('isUnitValid:', isUnitValid);
+    console.log('isOtherUnitValid:', isOtherUnitValid);
+    console.log('isUnitValueValid:', isUnitValueValid);
+    console.log('isAlcoholPercentageValid:', isAlcoholPercentageValid);
+    console.log('isPriceValid:', isPriceValid);
+    console.log('isExpensesValid:', isExpensesValid);
+
+    const result = isProductTypeValid &&
+                   isOtherProductTypeValid &&
+                   isProductNameValid &&
+                   isOtherProductNameValid &&
+                   isBatchCodeValid &&
+                   isQuantityValid &&
+                   isDateOptionValid &&
+                   isSpecificDateValid &&
+                   isExpirationDateValid &&
+                   isUnitValid &&
+                   isOtherUnitValid &&
+                   isUnitValueValid &&
+                   isAlcoholPercentageValid &&
+                   isPriceValid &&
+                   isExpensesValid;
+
+    console.log('Overall Validation Result:', result);
+    return result;
+}
+
+
+$('#addNewProduct').click(function (event) {
+    event.preventDefault();
+
+    if (!validateForm()) {
+        alert('Please correct the errors before saving.');
+        return;
+    }
+
+    $.ajax({
+        url: '/Products?handler=AddProduct',
+        type: 'POST',
+        data: $(this).closest('form').serialize(),
+        success: function (response) {
+            if (response.success) {
+                $('#NewProduct').modal('hide');
+                location.reload();
+            } else if (response.errors) {
+                let errorMessage = 'There were some issues with your submission:';
+                Object.keys(response.errors).forEach(function (key) {
+                    errorMessage += `\n- ${response.errors[key]}`;
+                });
+                alert(errorMessage);
+            }
+        },
+        error: function () {
+            alert('Error submitting order.');
+        }
+    });
+});
+
+
+
+
+        function loadProduct(productId) {
+            fetch(`/Products?handler=FindProductId&productId=` + productId)
+                .then(response => response.json())
+                .then(data => {
+                    document.querySelector('#Restock input[name="Product.ProductId"]').value = data.productId;
+                    document.querySelector('#Restock input[name="Product.ProductName"]').value = data.productName;
+                    document.querySelector('#Restock input[name="Product.ProductType"]').value = data.productType;
+                    document.querySelector('#Restock input[name="Product.BatchCode"]').value = data.batchCode;
+                    document.querySelector('#Restock input[name="Product.Quantity"]').value = data.quantity;
+                    document.querySelector('#Restock input[name="Product.UnitValue"]').value = data.unitValue;
+                    document.querySelector('#Restock input[name="Product.Price"]').value = data.price;
+                    document.querySelector('#Restock input[name="Product.Expenses"]').value = data.expenses;
+                    document.querySelector('#Restock input[name="Product.CreatedDate"]').value = data.createdDate;
+                    document.querySelector('#Restock input[name="Product.ExpirationDate"]').value = data.expirationDate;
+                    document.querySelector('#Restock label[for="Unit"]').textContent = `${data.unit}`;
+
+                    const alcoholPercentageInput = document.querySelector('#Restock input[name="Product.AlcoholPercentage"]');
+                    const alcoholPercentageContainer = document.getElementById('alcoholPercentageContainer');
+
+                    if (data.alcoholPercentage !== null && data.alcoholPercentage !== '') {
+                        alcoholPercentageInput.value = data.alcoholPercentage;
+                        alcoholPercentageContainer.style.display = 'block';
+                    } else {
+                        alcoholPercentageInput.value = '';
+                        alcoholPercentageContainer.style.display = 'none';
+                    }
+
+                    document.querySelector('#Restock input[name="Product.ProductSold"]').value = data.soldProducts;
+                })
+                .catch(error => console.error('Error loading product data:', error));
+        }
+
+
+document.getElementById('mySelect').addEventListener('change', function () {
+    const selectedTypeId = this.value;
+    const expirationDateContainer = document.getElementById('expirationDateContainer');
+    const optionalExpirationContainer = document.getElementById('optionalExpirationContainer');
+    const alcoholPercentageContainer = document.getElementById('alcoholPercentageContainer');
+    const optionalAlcoholContainer = document.getElementById('optionalAlcoholContainer');
+  
+    const productNameSelect = document.getElementById('SelectName');
+    productNameSelect.innerHTML = '<option value="none">None</option>';
+
+    if (selectedTypeId === 'Juice') {
+           expirationDateContainer.style.display = 'block';
+           optionalExpirationContainer.style.display = 'none';
+                isAlcoholPercentageValid = true;
+    } else {
+           expirationDateContainer.style.display = 'none';
+           optionalExpirationContainer.style.display = 'block';
+    }
+
+    if (selectedTypeId === 'Wine') {
+           alcoholPercentageContainer.style.display = 'block';
+           optionalAlcoholContainer.style.display = 'none';
+                isExpirationDateValid = true;
+    } else {
+           alcoholPercentageContainer.style.display = 'none';
+           optionalAlcoholContainer.style.display = 'block';
+                isAlcoholPercentageValid = true;
+                isExpirationDateValid = true;
+    }
+
+    if (selectedTypeId && selectedTypeId !== 'none' && selectedTypeId !== 'other') {
+
+        fetch(`/Products?handler=ProductNames&TypeName=${selectedTypeId}`)
+            .then(response => response.json())
+            .then(data => {
+
+                data.forEach(name => {
+                    const option = document.createElement('option');
+                    option.value = name;
+                    option.textContent = name;
+                    productNameSelect.appendChild(option);
+                });
+
+
+                const otherOption = document.createElement('option');
+                otherOption.value = 'other';
+                otherOption.textContent = 'Other';
+                productNameSelect.appendChild(otherOption);
+            })
+            .catch(error => console.error('Error fetching product names:', error));
+    } else {
+
+        const otherOption = document.createElement('option');
+        otherOption.value = 'other';
+        otherOption.textContent = 'Other';
+        productNameSelect.appendChild(otherOption);
+    }
+});
+
+ function confirmDelete(event) {
+          if (!confirm("Are you sure you want to delete this product?"))
+             {
+               event.preventDefault(); 
+             }
+           }
+
+function toggleInput() {
+    const productNameSelect = document.getElementById('SelectName');
+    const otherNameInput = document.getElementById('otherNameInputContainer');
+    otherNameInput.style.display = productNameSelect.value === 'other' ? 'block' : 'none';
+
+    const productTypeSelect = document.getElementById('mySelect');
+    const otherInput = document.getElementById('otherInputContainer');
+    otherInput.style.display = productTypeSelect.value === 'other' ? 'block' : 'none';
+
+    const unitSelect = document.getElementById('unitSelect');
+    const otherUnitInput = document.getElementById('otherUnitInput');
+    otherUnitInput.style.display = unitSelect.value === 'other' ? 'block' : 'none';
+
+    const noneUnitInput = document.getElementById('noneUnitInput');
+    noneUnitInput.style.display = unitSelect.value === 'none' ? 'none' : 'block';
+}
+
+
+document.getElementById('NewProduct').addEventListener('show.bs.modal', function () {
+    const dateOption = document.getElementById('dateOption');
+    if (dateOption) {
+        toggleDateInput(); 
+    }
+});
+
+function toggleDateInput() {
+    const dateOption = document.getElementById('dateOption').value;
+    const specificDateGroup = document.getElementById('specificDateGroup');
+    const dateInput = document.getElementById('date');
+
+    if (dateOption === 'today') {
+        specificDateGroup.style.display = 'none';
+        const today = new Date();
+        const localDate = today.toISOString().slice(0, 10); 
+        dateInput.value = localDate;
+
+        updateExpirationMin(localDate);
+        isSpecificDateValid = true;
+        isDateOptionValid = true;
+    } else {
+        specificDateGroup.style.display = 'block';
+        dateInput.value = '';
+        resetExpirationMin();
+    }
+}
+
+function addOneDay(dateString) {
+    const date = new Date(dateString);
+    date.setDate(date.getDate() + 1);
+    return date.toISOString().slice(0, 10); 
+}
+
+function updateExpirationMin(selectedDate) {
+    const expirationDateInput = document.getElementById('expirationDate');
+    const minExpirationDate = addOneDay(selectedDate);
+    expirationDateInput.setAttribute('min', minExpirationDate);
+    expirationDateInput.value = ''; 
+}
+
+function resetExpirationMin() {
+    const expirationDateInput = document.getElementById('expirationDate');
+    expirationDateInput.removeAttribute('min'); 
+    expirationDateInput.value = ''; 
+}
+
+document.getElementById('date').addEventListener('input', function () {
+    const selectedDate = this.value;
+    if (selectedDate) {
+
+        updateExpirationMin(selectedDate);
+        isDateOptionValid = true;
+    }
+});
+
+document.getElementById('optionalExpirationCheckbox').addEventListener('change', function () {
+    const expirationDateContainer = document.getElementById('expirationDateContainer');
+    if (this.checked) {
+        expirationDateContainer.style.display = 'block';
+
+        const dateInputValue = document.getElementById('date').value;
+        if (dateInputValue) {
+            isExpirationDateValid = false;
+            updateExpirationMin(dateInputValue);
+        }
+    } else {
+        isExpirationDateValid = true;
+        expirationDateContainer.style.display = 'none';
+    }
+});
+
+document.getElementById('optionalAlcoholCheckbox').addEventListener('change', function () {
+    const alcoholPercentageContainer = document.getElementById('alcoholPercentageContainer');
+    if (this.checked) {
+        alcoholPercentageContainer.style.display = 'block';
+         isAlcoholPercentageValid = false;
+    } else {
+        isAlcoholPercentageValid = true;
+        alcoholPercentageContainer.style.display = 'none';
+    }
+});
+
+
+    </script>
+</body>
+</html>

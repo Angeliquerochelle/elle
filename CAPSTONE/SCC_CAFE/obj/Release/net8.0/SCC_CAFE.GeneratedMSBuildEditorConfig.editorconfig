@@ -1,0 +1,99 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = SCC_CAFE
+build_property.RootNamespace = SCC_CAFE
+build_property.ProjectDir = S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = S:\Capstone 101\For Testing\for fixed\January 13 2025\CAPSTONE\SCC_CAFE
+build_property._RazorSourceGeneratorDebug = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/AccountSettings.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFNldHRpbmdzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Admin.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRtaW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Chart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2hhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/ExpiredProducts.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXhwaXJlZFByb2R1Y3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/ExpiredTable.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXhwaXJlZFRhYmxlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9nb3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Orders.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3JkZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Products.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZHVjdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Sales.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2FsZXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Shared/AdminNavigation.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXEFkbWluTmF2aWdhdGlvbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Shared/_PrintLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9QcmludExheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/Table.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVGFibGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/UsersLogs.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVXNlcnNMb2dzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[S:/Capstone 101/For Testing/for fixed/January 13 2025/CAPSTONE/SCC_CAFE/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

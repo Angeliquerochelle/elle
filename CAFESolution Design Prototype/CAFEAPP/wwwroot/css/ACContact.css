@@ -1,0 +1,90 @@
+﻿body {
+    font-family: fantasy;
+    margin: 0;
+    padding: 0;
+    background-color: whitesmoke;
+}
+
+nav {
+    padding: 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navbar li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    font-size: 20px;
+    color: #3498db;
+    transition: 0.5s;
+}
+
+    .navbar a:hover {
+        color: #f9004d;
+    }
+
+.buttons {
+    display: flex;
+    align-items: center;
+}
+
+.logina {
+    text-decoration: none;
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+.btna {
+    background: #000;
+    border-radius: 6px;
+    padding: 9px 25px;
+    text-decoration: none;
+    transition: 0.5s;
+    font-size: 18px;
+    color: white;
+}
+
+.logoa,
+.logoAbout,
+.btna,
+.logina,
+.logoContact {
+    font-family: fantasy;
+    color: #3498db;
+}
+
+.logos {
+    color: #f9004d;
+    font-family: fantasy;
+}
+
+.logoC {
+    font-size: 40px;
+    text-decoration: none;
+    font-family: fantasy;
+    color: #3498db;
+}
+
+.logoContact:active,
+.logoContact:focus,
+.logoContact:visited {
+    color: Highlight;
+}
+nav ul li, .linkAbout {
+    display: inline-block;
+    list-style: none;
+    margin: 15px 15px;
+    font-size: 20px;
+    margin-top: 10%;
+}

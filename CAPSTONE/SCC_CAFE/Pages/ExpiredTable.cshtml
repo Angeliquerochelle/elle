@@ -1,0 +1,76 @@
+﻿@page
+@model SCC_CAFE.Pages.ExpiredTableModel
+@{
+    ViewData["Title"] = "Print Table";
+    Layout = "_PrintLayout";
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            window.print();
+            window.onafterprint = function () {
+                window.location.href = '/ExpiredProducts';
+            };
+        });
+    </script>
+    <link rel="stylesheet" href="/css/Tables.css" />
+</head>
+<body>
+    <div class="table-container">
+        <table id="salesTable">
+            <thead>
+                <tr>
+                    <th colspan="9" style="text-align: center; font-weight: bold;">Expired Products</th>
+                </tr>
+                <tr>
+                    <th>Product</th>
+                    <th>Batch Code</th>
+                    <th>Unit</th>
+                    <th>Quantity</th>
+                    <th>Expenses</th>
+                    <th>Price</th>
+                    <th>Created Date</th>
+                    <th>Expiration Date</th>
+                    <th>Alcohol Percentage</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.Products != null && Model.Products.Any())
+                {
+
+
+                    foreach (var product in Model.Products)
+                    {
+                        <tr>
+                            <td>@product.ProductName</td>
+                            <td>@product.BatchCode</td>
+                            <td>@product.Unit</td>
+                            <td>@product.Quantity</td>
+                            <td>@product.Expenses</td>
+                            <td>@product.Price</td>
+                            <td>@product.CreatedDate.ToString("d")</td>
+                            <td>@product.ExpirationDate?.ToString("d")</td>
+                            @if (product.AlcoholPercentage == null)
+                            {
+                                <td>N/A</td>
+                            }
+                            else
+                            {
+                                <td>@product.AlcoholPercentage %</td>
+                            }
+                           
+                        </tr>
+                    }
+
+                }
+            </tbody>
+        </table>
+
+    </div>
+
+
+</body>
+</html>

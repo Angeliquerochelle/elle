@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\SCC_CAFE.props" />
+</Project>

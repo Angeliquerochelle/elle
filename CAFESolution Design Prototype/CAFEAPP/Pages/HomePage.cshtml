@@ -1,0 +1,128 @@
+﻿@page
+@model CAFEAPP.Pages.HomePageModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <style>
+        .card {
+            margin-bottom: 20px;
+        }
+
+        h2.dashboard-title {
+            text-align: left;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            padding-left: 15px;
+        }
+    </style>
+</head>
+
+<body>
+    <h2 class="dashboard-title">Dashboard</h2>
+
+    <div class="container">
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Daily Sales</h5>
+                        <p class="card-text">Total Sales: ₱300</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Weekly Sales</h5>
+                        <p class="card-text">Total Sales: ₱1500</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Monthly Sales</h5>
+                        <p class="card-text">Total Sales: ₱3500</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Yearly Sales</h5>
+                        <p class="card-text">Total Sales: ₱3500</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row mt-4">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Juice Stocks</h5>
+                        <br />
+                        <p class="card-text">Lemonade: 500</p>
+                        <p class="card-text">Blue Ternate: 300</p>
+                        <p class="card-text">Calamansi: 200</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Wine Stocks</h5>
+                        <br />
+                        <p class="card-text">Red Wine: 300</p>
+                        <p class="card-text">White Wine: 250</p>
+                        <p class="card-text">Black Wine: 200</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <canvas id="salesChart" width="400" height="200"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        var ctx = document.getElementById('salesChart').getContext('2d');
+        var salesChart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: ['Jan', 'Feb', 'Mar', 'Apr'],
+                datasets: [{
+                    label: 'Juice Sales',
+                    data: [200, 800, 350, 400],
+                    backgroundColor: 'rgba(255, 99, 132, 0.5)',
+                    borderColor: 'rgba(255, 99, 132, 1)',
+                    borderWidth: 1
+                }, {
+                    label: 'Wine Sales',
+                    data: [800, 400, 200, 350],
+                    backgroundColor: 'rgba(54, 162, 235, 0.5)',
+                    borderColor: 'rgba(54, 162, 235, 1)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    yAxes: [{
+                        ticks: {
+                            beginAtZero: true
+                        }
+                    }]
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>
+

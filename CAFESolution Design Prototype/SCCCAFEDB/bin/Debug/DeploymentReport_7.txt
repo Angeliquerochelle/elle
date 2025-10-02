@@ -1,0 +1,22 @@
+﻿** Highlights
+     Tables that will be rebuilt
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       None
+
+** User actions
+     Create
+       [dbo].[Products] (Table)
+       [dbo].[Users] (Table)
+       [dbo].[DeleteProduct] (Procedure)
+       [dbo].[DisplayProducts] (Procedure)
+       [dbo].[FindProductById] (Procedure)
+       [dbo].[Login] (Procedure)
+       [dbo].[UpdateProduct] (Procedure)
+       [dbo].[UploadProduct] (Procedure)
+
+** Supporting actions

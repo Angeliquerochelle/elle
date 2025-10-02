@@ -1,0 +1,1158 @@
+﻿@page
+@model SCC_CAFE.Pages.OrdersModel
+@{
+    ViewData["Title"] = "Order Entry";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+    <link rel="stylesheet" href="/css/Orders.css" />
+</head>
+<body>
+    @if (Model.NotificationAlert == false)
+    {
+        @if (Model.ExpiredProducts != null && @Model.ExpiredProducts.Any())
+        {
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Warning!</strong> Some of your products have expired:
+
+                <ul style="margin-left: 23px;">
+                    @foreach (var product in @Model.ExpiredProducts)
+                    {
+                        <li>@product.ProductName (Expired on @product.ExpirationDate?.ToShortDateString())</li>
+                    }
+                </ul>
+                <form method="post" asp-page-handler="CloseAlert">
+                    <button type="submit" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </form>
+            </div>
+        }
+    }
+
+    <div class="container">
+        <h1>Order Entry</h1>
+        <form id="orderForm" asp-page-handler="Order" method="post">
+            <label for="customer_name">Customer Name:</label>
+            <input asp-for="order.CustomerName" type="text" id="customer_name" required>
+
+            <label for="order_number">Order Number:</label>
+            <input asp-for="orderNumber.OrderNumber" type="number" id="order_number" readonly maxlength="18" required>
+            <span id="order_number_warning" style="color: red; display: none;">Order number already exists!</span>
+
+            <label for="product">Select Product Purchased:</label>
+            <select asp-for="order.ProductType" id="product">
+                <option value="none">None</option>
+                @if (Model?.ProductTypes != null && Model.ProductTypes.Any())
+                {
+                    foreach (var productType in Model.ProductTypes.Distinct())
+                    {
+                        <option value="@productType">@productType</option>
+                    }
+                }
+                else
+                {
+                    <option value="none">No products available</option>
+                }
+            </select>
+
+            <div class="inline-selection">
+                <div id="variants_options" style="display: none;">
+                    <label for="variants_type">Variants:</label>
+                    <select asp-for="order.ProductVariant" id="variants_type">
+                        <option value="none">Select a variant</option>
+                    </select>
+                </div>
+
+                <div id="batch_code_options" style="display: none;">
+                    <label for="batch_code">Batch Code:</label>
+                    <select asp-for="order.BatchCode" id="batch_code">
+                        <option value="none">Select a batch code</option>
+                    </select>
+                </div>
+
+                <div id="unit_type_options" style="display: none;">
+                    <label for="unit_type">Unit:</label>
+                    <select asp-for="order.ProductUnit" id="unit_type">
+                        <option value="none">Select a unit type</option>
+                    </select>
+                </div>
+
+                <div id="units_options" style="display: none;">
+                    <label for="unit_values">Value:</label>
+                    <select asp-for="order.ProductUnitValue" id="unit_values">
+                        <option value="none">Select a unit</option>
+                    </select>
+                </div>
+                <div id="alcohol_percentage_options" style="display: none;">
+                    <label for="alcohol_percentage">Alcohol %:</label>
+                    <select asp-for="order.AlcoholPercentage" id="alcohol_percentage">
+                        <option value="none">Select a alcohol %</option>
+                    </select>
+                </div>
+            </div>
+
+            <label for="quantity" id="quantity_label">Number of Bottles (Available: N/A):</label>
+            <input asp-for="order.ProductQuantity" type="number" id="quantity" min="1" required>
+            <div id="quantity_warning" style="color: red; display: none;"></div>
+
+
+            <div>
+                <label for="additional">Additional:</label>
+                <select asp-for="order.Additional" id="additional">
+                    <option value="none">No Additional</option>
+                    @if (Model?.ProductAdditionals != null && Model.ProductAdditionals.Any())
+                    {
+                        foreach (var additional in Model.ProductAdditionals.Distinct())
+                        {
+                            <option value="@additional">@additional</option>
+                        }
+                    }
+                </select>
+            </div>
+            <div class="inline-selection">
+
+                <div id="additional_batch_code_options" style="display: none;">
+                    <label for="additional_batch_code">Batch Code:</label>
+                    <select asp-for="order.AdditionalBatchCode" id="additional_batch_code">
+                        <option value="none">Select a batch code</option>
+                    </select>
+                </div>
+
+                <div id="additional_unit_type_options" style="display: none;">
+                    <label for="additional_unit_type">Additional Unit:</label>
+                    <select asp-for="order.AdditionalUnit" id="additional_unit_type">
+                        <option value="none">Select</option>
+                    </select>
+                </div>
+
+                <div id="additional_units_options" style="display: none;">
+                    <label for="additional_unit_values">Additional Value:</label>
+                    <select asp-for="order.AdditionalUnitValue" id="additional_unit_values">
+                        <option value="none">Select</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div id="additional_input" style="display: none;">
+                <label id="additional_quantity_label">Additional Available (Available: N/A):</label>
+                <input asp-for="order.AdditionalQuantity" type="number" id="bags_quantity" min="1">
+                <div id="additional_warning" style="color: red; display: none;"></div>
+            </div>
+            <div id="additional_price_edit_container" style="display: none;">
+                <label>
+                    <input type="checkbox" id="optionalAdditionalPriceEditCheckbox" />
+                    Additional Price Edit
+                </label>
+            </div>
+
+            <div id="additionalPriceEditContainer" style="display: none;">
+                <label>Additional Price Per Item :</label>
+                <input asp-for="order.AdditionalProductPrice" type="number" id="additionalPriceEdit" class="form-control" min="0">
+            </div>
+
+            <div id="optionalPriceEditContainer">
+                <label>
+                    <input type="checkbox" id="optionalPriceEditCheckbox">
+                    Price Edit
+                </label>
+            </div>
+
+            <div id="priceEditContainer" style="display: none;">
+                <label>Price Per Item:</label>
+                <input asp-for="order.ProductPrice" type="number" id="priceEdit" class="form-control" min="0">
+            </div>
+
+            <label for="payment">Mode of Payment:</label>
+            <div class="btn-group dropend">
+                <select asp-for="order.ModePayment" id="payment" onchange="handlePaymentChange()">
+                    <option value="none">None</option>
+                    @if (Model?.PaymentList != null && Model.PaymentList.Any())
+                    {
+                        foreach (var modeOfPayments in Model.PaymentList.Distinct())
+                        {
+                            <option value="@modeOfPayments.ModeOfPayments">@modeOfPayments.ModeOfPayments</option>
+                        }
+                    }
+                </select>
+                <button style="height: 50px;" type="button" class="btn btn-secondary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+                    <span class="visually-hidden">Toggle Dropright</span>
+                </button>
+                <ul class="dropdown-menu">
+                    <li>
+                        <a class="dropdown-item" data-bs-toggle="modal" data-bs-target="#EditModoOfPaymentsModal">View More</a>
+                    </li>
+                </ul>
+            </div>
+            <input onclick="confirmEnterOrder(event)" type="submit" value="Enter">
+        </form>
+    </div>
+
+
+    <!-- View More Mode Of Payment Modal -->
+    <div class="modal fade" id="EditModoOfPaymentsModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Modes of Payments</h5>
+                    <button style="margin-bottom:10px" type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <button type="button" class="btn btn-secondary" data-bs-toggle="modal" data-bs-target="#AddPaymentMethodForm">Add</button>
+                    @if (Model?.PaymentList != null && Model.PaymentList.Any())
+                    {
+                        <table class="table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Mode of Payment</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var modeOfPayments in Model.PaymentList.Distinct())
+                                {
+                                    <tr>
+                                        <td>@modeOfPayments.ModeOfPayments</td>
+                                        <td>
+                                            <form method="post" class="d-inline">
+                                                <button type="button" class="btn btn-secondary" onclick="loadPayment(@modeOfPayments.ModeOfPaymentId)" data-bs-toggle="modal" data-bs-target="#ModeOfPaymentEditForm">Edit</button>
+                                                <button asp-route-modeOfPaymentId="@modeOfPayments.ModeOfPaymentId" asp-page-handler="DeletePaymentType" type="submit" onclick="confirmDelete(event)" class="btn btn-danger">Delete</button>
+                                            </form>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    }
+                    else
+                    {
+                        <p>No modes of payment available.</p>
+                    }
+                </div>
+                <div class="modal-footer">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Payment Method Modal -->
+    <div class="modal fade" id="AddPaymentMethodForm" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Add Payment Type</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form method="post">
+                    <div class="modal-body">
+
+                        <div id="otherInputContainer">
+                            <span id="payment_type_warning" style="color: red; display: none;">Peyment Type already exists!</span>
+                            <input asp-for="AddPaymentTypeParameter" type="text" id="otherPaymentInput" placeholder="Please enter" />
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button asp-page-handler="AddPaymentType" onclick="confirmAdd(event)" type="submit" data-bs-dismiss="modal" class="btn btn-primary">Add</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Edit Payment method Modal -->
+    <div class="modal fade" id="ModeOfPaymentEditForm" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Payment Type</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                 <form method="post">
+                <div class="modal-body">
+
+                     <input name="paymentParameter.ModeOfPaymentId" type="hidden" />
+
+                     <div class="form-group">
+                         <label>Edit Payment Name</label>
+                            <input name="paymentParameter.ModeOfPayments" class="form-control" type="text" />
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button asp-page-handler="UpdatePaymentType" onclick="confirmUpdate(event)" type="submit" data-bs-dismiss="modal" class="btn btn-primary">Save changes</button>
+                </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+
+
+
+function loadPayment(ModeOfPaymentId) {
+          fetch(`/Orders?handler=FindPaymentTypeId&paymentTypeId=` + ModeOfPaymentId)
+               .then(response => response.json())
+                .then(data => {
+                    document.querySelector('#ModeOfPaymentEditForm input[name="paymentParameter.ModeOfPaymentId"]').value = data.modeOfPaymentId;
+                    document.querySelector('#ModeOfPaymentEditForm input[name="paymentParameter.ModeOfPayments"]').value = data.modeOfPayments;
+                })
+                .catch(error => console.error('Error loading product data:', error));
+        }
+
+
+      
+function handlePaymentChange() {
+     const paymentDropdown = document.getElementById('payment');
+     const otherInputContainer = document.getElementById('otherInputContainer');
+        
+        
+        if(paymentDropdown.value === 'none') {
+            isModeOfPaymentValid = false;
+        }
+        else{
+            isModeOfPaymentValid = true;
+        }
+}
+
+function fetchAdditionalBatchCode(selectedAdditional) {
+    $.ajax({
+        url: '/Orders?handler=AdditionalBatchCode',
+        type: 'GET',
+        data: { additionalProduct: selectedAdditional },
+        success: function (additionalBatchCode) {
+            $('#additional_batch_code').empty().append('<option value="none">Select</option>');
+            additionalBatchCode.forEach(function (additionalBatchCode) {
+                $('#additional_batch_code').append('<option value="' + additionalBatchCode + '">' + additionalBatchCode + '</option>');
+            });
+
+            updateAdditionalQuantityLabel();
+        },
+        error: function () {
+            alert('Error fetching unit types.');
+        }
+    });
+
+    $('#additional_batch_code').change(function () {
+        const additionalBatchCode = $(this).val();
+        $('#additional_unit_type_options').hide();
+        $('#additional_unit_type').empty().append('<option value="none">Select</option>');
+
+        if (additionalBatchCode !== 'none') {
+            $('#additional_unit_type_options').show();
+            fetchAdditionalUnitTypes($('#additional').val(), additionalBatchCode, '#additional_unit_type');
+        }
+    });
+
+}
+
+function fetchAdditionalUnitTypes(selectedAdditional, selectedAdditionalBatchCode) {
+    $.ajax({
+        url: '/Orders?handler=AdditionalUnitTypes',
+        type: 'GET',
+        data: { additionalProduct: selectedAdditional, additionalBatchCode: selectedAdditionalBatchCode },
+        success: function (unitTypes) {
+            $('#additional_unit_type').empty().append('<option value="none">Select</option>');
+            unitTypes.forEach(function (unitType) {
+                $('#additional_unit_type').append('<option value="' + unitType + '">' + unitType + '</option>');
+            });
+
+            updateAdditionalQuantityLabel();
+        },
+        error: function () {
+            alert('Error fetching unit types.');
+        }
+    });
+
+    $('#additional_unit_type').change(function () {
+        const additionalUnitType = $(this).val();
+        $('#additional_units_options').hide();
+        $('#additional_unit_values').empty().append('<option value="none">Select</option>');
+
+        if (additionalUnitType !== 'none') {
+            $('#additional_units_options').show();
+            fetchAdditionalUnitValues($('#additional').val(),$('#additional_batch_code').val(), additionalUnitType);
+        }
+    });
+
+}
+
+
+let isQuantityValid = true;
+let isAdditionalQuantityValid = true;
+let isOrderNumberValid = true;
+let isProductTypeValid = false;
+let isVariantValid = false; 
+let isBatchCodeValid = false; 
+let isUnitTypeValid = false; 
+let isUnitValueValid = false;
+let isAdditionalUnitTypeValid = true; 
+let isAdditionalUnitValueValid = true;
+let isAlcoholPercentageValid = false;
+let isModeOfPaymentValid = false;
+let isAlcoholRequired = false;
+
+
+$('#quantity').on('input', function () {
+    const quantityInput = $(this).val();
+    const productType = $('#product').val();
+    const variant = $('#variants_type').val();
+    const batchCode = $('#batch_code').val();
+    const unitType = $('#unit_type').val();
+    const unitValue = $('#unit_values').val();
+    const alcoholPercentage = $('#alcohol_percentage').val();
+
+
+
+     if (productType !== 'none' && variant !== 'none' && batchCode !== 'none' && unitType !== 'none' && unitValue !== 'none' &&
+        (!isAlcoholRequired || alcoholPercentage !== 'none')) {
+        
+        const requestData = {
+            productType: productType,
+            variant: variant,
+            batchCode: batchCode,
+            unitType: unitType,
+            unitValue: unitValue,
+        };
+
+        if (isAlcoholRequired) {
+            requestData.alcoholPercentage = alcoholPercentage;
+        }
+
+
+        $.ajax({
+            url: '/Orders?handler=ProductAvailability',
+            type: 'GET',
+                    data: requestData,
+            success: function (data) {
+                const availableQuantity = data.availableQuantity || 'N/A';
+                $('#quantity_label').text('Number of Bottles (Available: ' + availableQuantity + ')');
+
+                if (availableQuantity !== 'N/A' && quantityInput > availableQuantity) {
+                    $('#quantity_warning').text('Warning: The quantity exceeds the available stock for this product!').show();
+                    isQuantityValid = false;
+                } else {
+                    $('#quantity_warning').hide();
+                    isQuantityValid = true;
+                }
+            },
+            error: function () {
+                alert('Error fetching product availability.');
+            }
+        });
+    }
+});
+$('#bags_quantity').on('input', function () {
+    const additionalQuantityInput = $(this).val();
+    const additionalProduct = $('#additional').val();
+    const additionalBatchCode = $('#additional_batch_code').val();
+    const unitType = $('#additional_unit_type').val();
+    const unitValue = $('#additional_unit_values').val();
+
+            if (additionalProduct !== 'none' && additionalBatchCode !== 'none' && unitType !== 'none' && unitValue !== 'none') {
+        $.ajax({
+            url: '/Orders?handler=AdditionalAvailability',
+            type: 'GET',
+            data: {
+                additionalProduct: additionalProduct,
+                batchCode: additionalBatchCode,
+                unitType: unitType,
+                unitValue: unitValue
+            },
+            success: function (data) {
+                const availableQuantity = data.availableQuantity || 'N/A';
+                $('#additional_quantity_label').text(`Additional Available (Available: ${availableQuantity}):`);
+
+                if (availableQuantity !== 'N/A' && additionalQuantityInput > availableQuantity) {
+                    $('#additional_warning').text('Warning: The additional quantity exceeds the available stock!').show();
+                    isAdditionalQuantityValid = false;
+                } else {
+                    $('#additional_warning').hide();
+                    isAdditionalQuantityValid = true;
+                }
+            },
+            error: function () {
+                alert('Error fetching additional availability.');
+            }
+        });
+    }
+});
+
+
+$(document).ready(function () {
+           
+   $('#orderForm').submit(function (event) {
+    event.preventDefault();
+
+    const additionalValue = $('#additional').val();
+    const bagsQuantity = $('#bags_quantity').val();
+
+    if (additionalValue !== 'none') {
+        isAdditionalQuantityValid = bagsQuantity && parseInt(bagsQuantity) > 0;
+        if (!isAdditionalQuantityValid) {
+            $('#additional_warning').text('Please enter a valid quantity for additional items.').show();
+        } else {
+            $('#additional_warning').hide();
+        }
+    } else {
+        isAdditionalQuantityValid = true; 
+        $('#additional_warning').hide();
+    }
+
+    if (
+        !isQuantityValid ||
+        !isAdditionalQuantityValid ||
+        !isOrderNumberValid ||
+        !isProductTypeValid ||
+        !isVariantValid ||
+        !isBatchCodeValid ||
+        !isUnitTypeValid ||
+        !isUnitValueValid ||
+        !isAlcoholPercentageValid ||
+        !isModeOfPaymentValid ||
+        ($('#additional').val() !== 'none' && (!isAdditionalUnitTypeValid || !isAdditionalUnitValueValid))
+    ) {
+        alert('Please correct the errors before submitting.');
+        return;
+    }
+
+    $.ajax({
+        url: '/Orders?handler=Order',
+        type: 'POST',
+        data: $(this).serialize(),
+        success: function (response) {
+            if (response.success) {
+              location.reload();
+              $('body').prepend('<div class="notification">Order submitted successfully!</div>');
+              setTimeout(function () {
+              $('.notification').fadeOut(500, function () {
+              $(this).remove();
+              });
+              }, 3000);
+
+            } else if (response.errors) {
+              Object.keys(response.errors).forEach(function (key) {
+               const errorMessage = response.errors[key];
+              $(`#${key}_warning`).text(errorMessage).show();
+             });
+        }
+
+        },
+        error: function () {
+            alert('Error submitting order.');
+        }
+    });
+});
+
+
+    $('#product').change(function () {
+        const productType = $(this).val();
+        resetProductsFields();
+
+        if (productType !== 'none') {
+            $('#variants_options').fadeIn();
+            fetchProductNames(productType, '#variants_type');
+            updateQuantityLabel();
+            isProductTypeValid = true; 
+            $('#product_warning').hide();
+        } else {
+            $('#variants_options').fadeOut();
+            updateQuantityLabel();
+            isProductTypeValid = false; 
+            $('#product_warning').text('Please select a valid product.').show();
+        }
+    });
+
+    $('#variants_type').change(function () {
+        const productName = $(this).val();
+        $('#batch_code_options').hide();
+        $('#unit_type_options').hide();
+        $('#units_options').hide();
+        $('#alcohol_percentage_options').hide();
+        $('#unit_values').empty().append('<option value="none">Select</option>');
+
+        if (productName !== 'none') {
+            $('#batch_code_options').fadeIn();
+            fetchBatchCode(productName, '#batch_code');
+            updateQuantityLabel();
+            isVariantValid = true; 
+            $('#variants_warning').hide();
+        } else {
+            isVariantValid = false; 
+            $('#priceEdit').val('');
+            $('#variants_warning').text('Please select a valid variant.').show();
+        }
+    });
+
+    $('#batch_code').change(function () {
+        const batchcode = $(this).val();
+        $('#unit_type_options').hide();
+        $('#units_options').hide();
+        $('#alcohol_percentage_options').hide();
+        $('#unit_values').empty().append('<option value="none">Select</option>');
+
+        if (batchcode !== 'none') {
+            $('#unit_type_options').fadeIn();
+            fetchUnitTypes(batchcode, '#unit_type');
+            updateQuantityLabel();
+            isBatchCodeValid = true; 
+            $('#batch_code_warning').hide();
+        } else {
+            isBatchCodeValid = false; 
+            $('#priceEdit').val('');
+            $('#batch_code_warning').text('Please select a valid batch code.').show();
+        }
+    });
+
+    $('#unit_type').change(function () {
+        const unitType = $(this).val();
+        $('#units_options').hide();
+        $('#alcohol_percentage_options').hide();
+        $('#unit_values').empty().append('<option value="none">Select</option>');
+
+        if (unitType !== 'none') {
+            $('#units_options').fadeIn();
+            fetchUnitValues(unitType, '#unit_values');
+            updateQuantityLabel();
+            isUnitTypeValid = true; 
+            $('#unit_type_warning').hide();
+        } else {
+            isUnitTypeValid = false; 
+            $('#priceEdit').val('');
+            $('#unit_type_warning').text('Please select a valid unit type.').show();
+        }
+    });
+
+    $('#unit_values').change(function () {
+    const unitValue = $(this).val();
+        $('#alcohol_percentage_options').hide();
+
+    if (unitValue !== 'none') {
+        fetchAlcoholPercentage(unitValue, '#alcohol_percentage');
+        updateQuantityLabel();
+         if (!isAlcoholRequired) {
+            isAlcoholPercentageValid = true; 
+        } else {
+            isAlcoholPercentageValid = false; 
+        }
+        isUnitValueValid = true; 
+        $('#unit_value_warning').hide();
+    } else {
+        updateQuantityLabel();
+        isUnitValueValid = false; 
+        isAlcoholPercentageValid = false;
+        $('#priceEdit').val('');
+        $('#unit_value_warning').text('Please select a valid alcohol percentage.').show();
+    }
+
+    });
+
+     $('#alcohol_percentage').change(function () {
+        const alcoholPercentage = $(this).val();
+
+        if (alcoholPercentage !== 'none') {
+            updateQuantityLabel();
+            isAlcoholPercentageValid = true; 
+            $('#alcohol_percentage_warning').hide();
+        } else {
+            updateQuantityLabel();
+            isAlcoholPercentageValid = false; 
+            $('#priceEdit').val('');
+            $('#alcohol_percentage_warning').text('Please select a valid alcohol percentage.').show();
+        }
+
+    });
+
+    $('#additional').change(function () {
+        const additionalProduct = $(this).val();
+        resetAdditionalFields();
+
+        if (additionalProduct !== 'none') {
+            $('#additional_input').fadeIn();
+            $('#bags_quantity').attr('required', true);
+            $('#additional_batch_code_options').fadeIn();
+            fetchAdditionalBatchCode(additionalProduct);
+            updateAdditionalQuantityLabel();
+            $('#additional_price_edit_container').fadeIn();
+            isAdditionalUnitTypeValid = false; 
+            isAdditionalUnitValueValid = false; 
+        } else {
+
+            isAdditionalUnitTypeValid = true;
+            isAdditionalUnitValueValid = true;
+            $('#additional_quantity_label').text('Additional Available (Available: N/A):');
+            $('#additional_price_edit_container').fadeOut();
+        }
+    });
+
+
+    $('#additional_batch_code').change(function () {
+        const additionalBatchcode = $(this).val();
+        $('#additional_unit_type_options').hide();
+        $('#additional_units_options').hide();
+        $('#additional_unit_type').empty().append('<option value="none">Select</option>');
+
+        if (additionalBatchcode !== 'none') {
+            $('#additional_unit_type_options').fadeIn();
+            fetchAdditionalUnitTypes($('#additional').val(), additionalBatchcode);
+            isAdditionalUnitTypeValid = true; 
+            $('#additional_unit_type_warning').hide();
+        } else {
+            $('#additional_unit_type_options').hide();
+            isAdditionalUnitTypeValid = false; 
+            $('#additionalPriceEdit').val('');
+            $('#additional_unit_type_warning').text('Please select a valid additional unit type.').show();
+        }
+        updateAdditionalQuantityLabel();
+    });
+
+    $('#additional_unit_type').change(function () {
+        const additionalUnitType = $(this).val();
+        $('#additional_units_options').hide();
+        $('#additional_unit_values').empty().append('<option value="none">Select</option>');
+
+        if (additionalUnitType !== 'none') {
+            $('#additional_units_options').fadeIn();
+            fetchAdditionalUnitValues($('#additional').val(),$('#additional_batch_code').val(), additionalUnitType);
+            isAdditionalUnitTypeValid = true; 
+            $('#additional_unit_type_warning').hide();
+        } else {
+            isAdditionalUnitTypeValid = false; 
+            $('#additionalPriceEdit').val('');
+            $('#additional_unit_type_warning').text('Please select a valid additional unit type.').show();
+        }
+        updateAdditionalQuantityLabel();
+    });
+
+    $('#additional_unit_values').change(function () {
+        const additionalUnitValue = $(this).val();
+
+        if (additionalUnitValue !== 'none') {
+            isAdditionalUnitValueValid = true; 
+            $('#additional_unit_value_warning').hide();
+        } else {
+            isAdditionalUnitValueValid = false; 
+            $('#additionalPriceEdit').val('');
+            $('#additional_unit_value_warning').text('Please select a valid additional unit value.').show();
+        }
+
+        updateAdditionalQuantityLabel();
+    });
+
+    function resetProductsFields() {
+        $('#variants_options').hide();
+        $('#batch_code_options').hide();
+        $('#unit_type_options').hide();
+        $('#units_options').hide();
+        $('#alcohol_percentage_options').hide();
+        $('#quantity_label').text('Number of Bottles (Available: N/A)');
+        isAlcoholRequired = false;
+        isQuantityValid = true;
+        $('#priceEdit').val('');
+
+    }
+
+
+    function resetAdditionalFields() {
+        $('#additional_quantity_label').text('Additional Available (Available: N/A):');
+        $('#additional_input').hide();
+        $('#additional_unit_type_options').hide();
+        $('#additional_batch_code_options').hide();
+        $('#additional_units_options').hide();
+        isAdditionalQuantityValid = true;
+        $('#additionalPriceEdit').val('');
+
+    }
+
+  function updateQuantityLabel() {
+    const productType = $('#product').val();
+    const variant = $('#variants_type').val();
+    const batchCode = $('#batch_code').val();
+    const unitType = $('#unit_type').val();
+    const unitValue = $('#unit_values').val();
+    const alcoholPercentage = $('#alcohol_percentage').val();
+
+    console.log(productType, variant, batchCode, unitType, unitValue, alcoholPercentage, isAlcoholRequired);
+
+    if (productType === 'none' || variant === 'none' || batchCode === 'none' || unitType === 'none' || unitValue === 'none' ||
+        (isAlcoholRequired && alcoholPercentage === 'none')) {
+        
+        const staticText = 'Number of Bottles (Available: ';
+        const dynamicText = 'N/A';
+        const closingParenthesis = ')';
+
+        $('#quantity_label').text(staticText);
+        $('#quantity_label').append('<span id="quantity_value">' + dynamicText + '</span>');
+        $('#quantity_label').append(closingParenthesis);
+
+        $('#quantity_value').hide().fadeIn(300);
+        return;
+    }
+
+    if (productType !== 'none' && variant !== 'none' && batchCode !== 'none' && unitType !== 'none' && unitValue !== 'none' &&
+        (!isAlcoholRequired || alcoholPercentage !== 'none')) {
+        
+        const requestData = {
+            productType: productType,
+            variant: variant,
+            batchCode: batchCode,
+            unitType: unitType,
+            unitValue: unitValue,
+        };
+
+        if (isAlcoholRequired) {
+            requestData.alcoholPercentage = alcoholPercentage;
+        }
+
+        $.ajax({
+            url: '/Orders?handler=ProductAvailability',
+            type: 'GET',
+            data: requestData,
+            success: function (data) {
+                const availableQuantity = data.availableQuantity || 'N/A';
+                const staticText = 'Number of Bottles (Available: ';
+                const dynamicText = availableQuantity;
+                const closingParenthesis = ')';
+                $('#quantity_label').text(staticText);
+                $('#quantity_label').append('<span id="quantity_value">' + dynamicText + '</span>');
+                $('#quantity_label').append(closingParenthesis);
+
+                $('#quantity_value').hide().fadeIn(300);
+
+                if (data.price !== undefined) {
+                    $('#priceEdit').val(data.price);
+                } else {
+                    $('#priceEditContainer').fadeOut();
+                }
+            },
+            error: function () {
+                alert('Error fetching product details.');
+                $('#quantity_label').text('Number of Bottles (Available: N/A)');
+                $('#priceEditContainer').fadeOut();
+            }
+        });
+    }
+}
+
+
+
+    function updateAdditionalQuantityLabel() {
+    const additionalProduct = $('#additional').val();
+    const additionalBatchCode = $('#additional_batch_code').val();
+    const unitType = $('#additional_unit_type').val();
+    const unitValue = $('#additional_unit_values').val();
+
+    if (additionalProduct === 'none' ||additionalBatchCode ==='none' || unitType === 'none' || unitValue === 'none') {
+        const labelText = `Additional Available (Available: N/A):`;
+
+        const staticText = `Additional Available (Available: `;
+        const dynamicText = `N/A`;
+        const closingParenthesis = `):`;
+
+        $('#additional_quantity_label').text(staticText);
+        $('#additional_quantity_label').append('<span id="quantity_value">' + dynamicText + '</span>');
+        $('#additional_quantity_label').append(closingParenthesis);
+
+        $('#quantity_value').hide().fadeIn(300);
+
+    }
+
+    if (additionalProduct !== 'none' && additionalBatchCode !=='none' && unitType !== 'none' && unitValue !== 'none') {
+        $.ajax({
+            url: '/Orders?handler=AdditionalAvailability',
+            type: 'GET',
+            data: {
+                additionalProduct: additionalProduct,
+                batchCode: additionalBatchCode,
+                unitType: unitType,
+                unitValue: unitValue
+            },
+            success: function (data) {
+                const availableQuantity = data.availableQuantity || 'N/A';
+                const labelText = `Additional Available (Available: ${availableQuantity}):`;
+
+                const staticText = `Additional Available (Available: `;
+                const dynamicText = `${availableQuantity}`;
+                const closingParenthesis = `):`;
+
+                $('#additional_quantity_label').text(staticText);
+                $('#additional_quantity_label').append('<span id="quantity_value">' + dynamicText + '</span>');
+                $('#additional_quantity_label').append(closingParenthesis);
+
+                $('#quantity_value').hide().fadeIn(300);
+
+                if (data.price !== undefined) {
+                    $('#additionalPriceEdit').val(data.price);
+                } else {
+                    $('#additionalPriceEditContainer').fadeOut();
+                }
+
+            },
+            error: function () {
+                alert('Error fetching additional availability.');
+            }
+        });
+    }
+}
+
+
+
+    function fetchProductNames(type, targetSelect) {
+        $.ajax({
+            url: '/Orders?handler=ProductNames',
+            type: 'GET',
+            data: { typeName: type },
+            success: function (data) {
+                const uniqueNames = new Set(data);
+                $(targetSelect).empty().append('<option value="none">Select</option>');
+                uniqueNames.forEach(name => {
+                    $(targetSelect).append('<option value="' + name + '">' + name + '</option>');
+                });
+            },
+            error: function () {
+                alert('Error fetching product names.');
+            }
+        });
+    }
+
+    function fetchBatchCode(name, targetSelect) {
+        $.ajax({
+            url: '/Orders?handler=BatchCode',
+            type: 'GET',
+            data: { productName: name },
+            success: function (data) {
+                $(targetSelect).empty().append('<option value="none">Select</option>');
+                data.forEach(batchCode => {
+                    $(targetSelect).append('<option value="' + batchCode + '">' + batchCode + '</option>');
+                });
+            },
+            error: function () {
+                alert('Error fetching unit types.');
+            }
+        });
+    }
+
+    function fetchUnitTypes(batchCode, targetSelect) {
+        const productName = $('#variants_type').val();
+        $.ajax({
+            url: '/Orders?handler=UnitTypes',
+            type: 'GET',
+            data: { productName: productName, batchCode: batchCode },
+            success: function (data) {
+                $(targetSelect).empty().append('<option value="none">Select</option>');
+                data.forEach(unitType => {
+                    $(targetSelect).append('<option value="' + unitType + '">' + unitType + '</option>');
+                });
+            },
+            error: function () {
+                alert('Error fetching unit types.');
+            }
+        });
+    }
+
+    function fetchUnitValues(unitType, targetSelect) {
+        const productName = $('#variants_type').val();
+        const batchCode = $('#batch_code').val();
+        $.ajax({
+            url: '/Orders?handler=UnitValues',
+            type: 'GET',
+            data: { productName: productName, batchCode: batchCode, unitType: unitType },
+            success: function (data) {
+                $(targetSelect).empty().append('<option value="none">Select</option>');
+                data.forEach(unitValue => {
+                    $(targetSelect).append('<option value="' + unitValue + '">' + unitValue + '</option>');
+                });
+            },
+            error: function () {
+                alert('Error fetching unit values.');
+            }
+        });
+    }
+
+    function fetchAdditionalUnitValues(additionalProduct,additionalBatchCode, additionalUnitType) {
+        $.ajax({
+            url: '/Orders?handler=AdditionalUnitValues',
+            type: 'GET',
+            data: { productName: additionalProduct, additionalBatchCode:additionalBatchCode,  unitType: additionalUnitType },
+            success: function (data) {
+                $('#additional_unit_values').empty().append('<option value="none">Select</option>');
+                data.forEach(unitValue => {
+                    $('#additional_unit_values').append('<option value="' + unitValue + '">' + unitValue + '</option>');
+                });
+                updateAdditionalQuantityLabel();
+            },
+            error: function () {
+                alert('Error fetching additional unit values.');
+            }
+
+        });
+    }
+    
+ function fetchAlcoholPercentage(unitValue, targetSelect) {
+    const productName = $('#variants_type').val();
+    const batchCode = $('#batch_code').val();
+    const unitType = $('#unit_type').val();
+
+    $.ajax({
+        url: '/Orders?handler=AlcoholPercentage',
+        type: 'GET',
+        data: { productName: productName, batchCode: batchCode, unitType: unitType, unitValue: unitValue },
+        success: function (data) {
+            $(targetSelect).empty().append('<option value="none">Select</option>');
+
+            if (data && Array.isArray(data) && data.length > 0) {
+                data.forEach(alcoholPercentage => {
+                    if (alcoholPercentage) { 
+                        $(targetSelect).append('<option value="' + alcoholPercentage + '">' + alcoholPercentage + '</option>');
+                    }
+                });
+
+                isAlcoholRequired = data.some(alcoholPercentage => alcoholPercentage !== null);
+
+                if (isAlcoholRequired) {
+                    $('#alcohol_percentage_options').fadeIn();
+                    isAlcoholPercentageValid = false;
+                } else {
+                    $('#alcohol_percentage_options').fadeOut();
+                    isAlcoholPercentageValid = true;
+                }
+            } else {
+                $('#alcohol_percentage_options').fadeOut();
+                isAlcoholRequired = false;
+                isAlcoholPercentageValid = true;
+            }
+            updateQuantityLabel();
+        },
+        error: function () {
+            alert('Error fetching alcohol percentage.');
+            $('#alcohol_percentage_options').fadeOut();
+            isAlcoholRequired = false;
+
+            updateQuantityLabel();
+        }
+    });
+}
+
+
+});
+
+let isAddModeOfPaymentValid = true;
+
+$('#otherPaymentInput').on('input', function () {
+    const paymentName = $(this).val().trim();
+
+    if (paymentName) {
+        $.ajax({
+            url: '/Orders?handler=CheckPaymentName',
+            type: 'GET',
+            data: { paymentName: paymentName },
+            success: function (response) {
+                if (response.isDuplicate) {
+                    $('#payment_type_warning')
+                        .text('Payment Type already exists!')
+                        .show();
+                        isAddModeOfPaymentValid = false;
+                } else {
+                    isAddModeOfPaymentValid = true;
+                    $('#payment_type_warning').hide();
+                }
+            },
+            error: function () {
+                alert('Error checking payment type.');
+            }
+        });
+    } else {
+        $('#payment_type_warning')
+            .text('Please specify a valid payment type.')
+            .show();
+    }
+
+    console.log('Mode of payment valid:', isModeOfPaymentValid);
+});
+
+$('#order_number').on('input', function () {
+    const orderNumber = $(this).val();
+
+    if (orderNumber) {
+        $.ajax({
+            url: '/Orders?handler=CheckOrderNumber',
+            type: 'GET',
+            data: { orderNumber: orderNumber },
+            success: function (response) {
+                if (response.isDuplicate) {
+                    $('#order_number_warning').text('Order number already exists!').show();
+                    isOrderNumberValid = false; 
+                } else {
+                    $('#order_number_warning').hide();
+                    isOrderNumberValid = true; 
+                }
+            },
+            error: function () {
+                alert('Error checking order number.');
+                isOrderNumberValid = false; 
+            }
+        });
+    } else {
+        $('#order_number_warning').hide();
+        isOrderNumberValid = true; 
+    }
+});
+
+function confirmEnterOrder(event) {
+        if (!confirm("Are you sure you want to submit this order?")) {
+            event.preventDefault(); 
+        }
+    }
+
+function confirmDelete(event) {
+    const message = "Are you sure you want to delete this payment type?\n\n" +
+                    "If you delete this payment type, it will be permanently removed from the system.\n" +
+                    "This action cannot be undone, and it will affect any records or pages where this payment type is used.\n" +
+                    "Please confirm if you are sure about this action.";
+
+    if (!confirm(message)) {
+        event.preventDefault();
+    }
+}
+function confirmAdd(event) {
+    if (!isAddModeOfPaymentValid) {
+        event.preventDefault();  
+        alert('Please ensure that the payment type is valid before adding.');
+        return;
+    }
+
+    const message = "Are you sure you want to add this new payment type?\n\n" +
+                    "Once you add this payment type, it will be available for use across the system.\n" +
+                    "Please ensure that all the details are correct before adding.";
+
+    if (!confirm(message)) {
+        event.preventDefault();
+    }
+}
+
+function confirmUpdate(event) {
+    const message = "Are you sure you want to update this payment type?\n\n" +
+                    "If you update this payment type, it will automatically reflect the changes in the payment type displayed on the sales page.\n" +
+                    "This update will affect all instances where this payment type is used, so please ensure the details are correct before proceeding.";
+
+    if (!confirm(message)) {
+        event.preventDefault();
+    }
+}
+
+document.getElementById('optionalPriceEditCheckbox').addEventListener('change', function () {
+         const alcoholPercentageContainer = document.getElementById('priceEditContainer');
+         alcoholPercentageContainer.style.display = this.checked ? 'block' : 'none';
+});
+document.getElementById('optionalAdditionalPriceEditCheckbox').addEventListener('change', function () {
+         const alcoholPercentageContainer = document.getElementById('additionalPriceEditContainer');
+         alcoholPercentageContainer.style.display = this.checked ? 'block' : 'none';
+});
+</script>
+</body>
+</html>

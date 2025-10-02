@@ -1,0 +1,143 @@
+﻿@page
+@model SCC_CAFE.Pages.ChartModel
+@{
+    ViewData["Title"] = "Print Chart";
+    Layout = "_PrintLayout";
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        window.print();
+        window.onafterprint = function () {
+            window.location.href = '/Sales'; 
+        };
+    });
+</script>
+    <style>
+        .PrintDetails {
+            display: flex;
+            flex-wrap: wrap; 
+            gap: 10px; 
+            align-items: center; 
+            font-size: 23px; 
+            margin-left: 60px;
+        }
+
+            .PrintDetails p {
+                margin: 0;
+                margin-top: 10px;
+                margin-left:10px;
+                margin-bottom:10px;
+               
+            }
+
+    </style>
+      <link rel="stylesheet" href="/css/Charts.css" />
+   </head>
+       <body>
+       @if (Model._selectedParameter != null)
+           {
+        <div class="PrintDetails">
+            <p><strong>Payment:</strong>&nbsp; @Model._selectedParameter.PaymentType</p>
+            @if (Model._selectedParameter.ProductName != "All")
+            {
+                <p><strong>Unit:</strong>&nbsp; @Model._selectedParameter.UnitValue @Model._selectedParameter.Unit</p>
+            }
+            <p><strong>Financial:</strong>&nbsp; @Model._selectedParameter.FinancialType</p>
+            <p><strong>Total:&nbsp; ₱</strong> @Model.TotalIncome</p>
+
+        </div>
+           }
+     <div class="chartstyle">
+        <canvas  id="productSalesChart" width="120" height="60"></canvas>
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const productSalesData = {
+                labels: @Html.Raw(Json.Serialize(Model.LastMonths.Select(m => m.Name))),
+                datasets: [
+        @foreach (var group in Model.GroupedSales)
+        {
+            var productName = group.Key;
+            var randomColor = Model.ProductColors.ContainsKey(productName)
+            ? Model.ProductColors[productName]
+            : "#000000";
+            <text>
+                            {
+                                label: '@group.Key',
+                            data: [
+                @for (int i = 0; i < Model.LastMonths.Count; i++)
+                {
+                    var monthName = Model.LastMonths[i].Name;
+                    var salesForMonth = group.Value.MonthlySales.ContainsKey(monthName) ? group.Value.MonthlySales[monthName] : 0;
+                    @salesForMonth
+                    @((i < Model.LastMonths.Count - 1) ? "," : "")
+                }
+                            ],
+                            backgroundColor: '@randomColor', 
+                            borderColor: '#000000', 
+                            borderWidth: 3 
+                                },
+            </text>
+        }
+                    ]
+            };
+
+            const ctx = document.getElementById('productSalesChart').getContext('2d');
+            new Chart(ctx, {
+                type: 'bar',
+                data: productSalesData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            labels: {
+                                font: {
+                                    size: 27 
+                                }
+                            }
+                        },
+                        tooltip: {
+                            bodyFont: {
+                                size: 23 
+                            }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: {
+                                font: {
+                                    size: 25 
+                                }
+                            },
+                            grid: {
+                                color: "#D3D3D3",
+                                lineWidth: 1 
+                            }
+                        },
+                        y: {
+                            ticks: {
+                                font: {
+                                    size: 25 
+                                }
+                            },
+                            grid: {
+                                color: "#D3D3D3",
+                                lineWidth: 1 
+                            }
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+
+ </body>
+ </html>

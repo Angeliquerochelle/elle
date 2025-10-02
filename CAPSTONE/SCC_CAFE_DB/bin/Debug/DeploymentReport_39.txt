@@ -1,0 +1,20 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       [dbo].[ProductTypeList]
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The column [dbo].[ProductTypeList].[TypeId] is being dropped, data loss could occur.
+
+** User actions
+     Recreate table
+       [dbo].[ProductTypeList] (Table)
+
+** Supporting actions
+     Refresh
+       [dbo].[AddProduct] (Procedure)
+
+The column [dbo].[ProductTypeList].[TypeId] is being dropped, data loss could occur.
+

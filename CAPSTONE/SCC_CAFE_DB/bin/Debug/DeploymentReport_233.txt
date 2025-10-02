@@ -1,0 +1,30 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The type for column Password in table [dbo].[Users] is currently  NCHAR (10) NULL but is being changed to  VARCHAR (100)
+         NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  VARCHAR
+         (100) NULL.
+
+** User actions
+     Alter
+       [dbo].[Users] (Table)
+       [dbo].[Login] (Procedure)
+       [dbo].[UpdateAdminInfo] (Procedure)
+       [dbo].[UpdateUserInfo] (Procedure)
+       [dbo].[InsertUserLogs] (Procedure)
+     Create
+       [dbo].[ResetPassword] (Procedure)
+
+** Supporting actions
+     Refresh
+       [dbo].[FindAccountById] (Procedure)
+       [dbo].[GetAdminEmail] (Procedure)
+
+The type for column Password in table [dbo].[Users] is currently  NCHAR (10) NULL but is being changed to  VARCHAR (100) NULL. Data loss could occur and deployment may fail if the column contains data that is incompatible with type  VARCHAR (100) NULL.
+If this deployment is executed, changes to [dbo].[Users] might introduce run-time errors in [dbo].[FindAdminAccountById].
+

@@ -1,0 +1,143 @@
+﻿@page
+@model SCC_CAFE.Pages.ExpiredProductsModel
+@{
+    ViewData["Title"] = "Expired Products";
+    var philippineTimeZone = TimeZoneInfo.FindSystemTimeZoneById("Asia/Manila");
+    var philippineTimeNow = TimeZoneInfo.ConvertTimeFromUtc(DateTime.UtcNow, philippineTimeZone);
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expired Products</title>
+    <link rel="stylesheet" href="/css/Products.css" />
+</head>
+<body>
+
+    @if (Model.NotificationAlert == false)
+    {
+        @if (Model.ExpiredProducts != null && @Model.ExpiredProducts.Any())
+        {
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Warning!</strong> Some of your products have expired:
+
+                <ul style="margin-left: 23px;">
+                    @foreach (var product in @Model.ExpiredProducts)
+                    {
+                        <li>@product.ProductName (Expired on @product.ExpirationDate?.ToShortDateString())</li>
+                    }
+                </ul>
+                <form method="post" asp-page-handler="CloseAlert">
+                    <button type="submit" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </form>
+            </div>
+        }
+    }
+
+    <div class="container">
+        <h1 class="Product-title">Expired Products</h1>
+
+        <a role="button" href="/ExpiredTable" class="btn btn-secondary" style="margin-bottom: 10px;padding: 7px 38px;font-size: 19px;">Print</a>
+        @if (Model?.ProductTypeGroups != null && Model.ProductTypeGroups.Any())
+        {
+            @foreach (var typeGroup in Model.ProductTypeGroups
+           .Where(tg => tg.MonthGroups.Any(mg => mg.ProductList?.Any(p => p.ExpirationDate.HasValue && p.ExpirationDate <= philippineTimeNow) ?? false)))
+            {
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="card">
+                            <div class="card-body">
+
+                                @foreach (var monthGroup in typeGroup.MonthGroups
+                               .Where(mg => mg.ProductList?.Any(p => p.ExpirationDate.HasValue && p.ExpirationDate <= philippineTimeNow) ?? false))
+                                {
+                                    <h3>@monthGroup.Month</h3>
+                                    <h4 class="card-subtitle mb-2 text-muted">@typeGroup.ProductType</h4>
+
+                                    <table class="table">
+                                        <thead>
+                                            <tr>
+                                                <th>Product</th>
+                                                <th>Batch Code</th>
+                                                <th>Unit</th>
+                                                <th>Quantity</th>
+                                                <th>Products Sold</th>
+                                                <th>Expenses</th>
+                                                <th>Price</th>
+                                                <th>Created Date</th>
+                                                <th>Expiration Date</th>
+                                                @if (monthGroup.ProductList?.Any(p => p.AlcoholPercentage != null) == true)
+                                                {
+                                                    <th>Alcohol Percentage</th>
+                                                }
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            @if (monthGroup.ProductList != null)
+                                            {
+                                                @foreach (var product in monthGroup.ProductList.Where(p => p.ExpirationDate.HasValue && p.ExpirationDate <= philippineTimeNow))
+                                                {
+                                                    <tr>
+                                                        <td>@product.ProductName</td>
+                                                        <td>@product.BatchCode</td>
+                                                        <td>@product.UnitValue&nbsp;@product.Unit</td>
+                                                        <td>@product.Quantity</td>
+                                                        <td>@product.SoldProducts</td>
+                                                        <td>₱@product.Expenses.ToString("N2")</td>
+                                                        <td>₱@product.Price.ToString("N2")</td>
+                                                        <td>@product.CreatedDate.ToString("d")</td>
+                                                        <td>@product.ExpirationDate?.ToString("d")</td>
+                                                        @if (monthGroup.ProductList?.Any(p => p.AlcoholPercentage != null) == true)
+                                                        {
+                                                            @if (product.AlcoholPercentage != null)
+                                                            {
+                                                                <td>@product.AlcoholPercentage</td>
+                                                            }
+                                                            else
+                                                            {
+                                                                <td>N/A</td>
+                                                            }
+                                                        }
+                                                    </tr>
+                                                }
+                                            }
+                                        </tbody>
+                                    </table>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+    else
+    {
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card">
+                    <div class="card-body">
+
+                        <h3>N/A</h3>
+                        <h4 class="card-subtitle mb-2 text-muted">N/A</h4>
+                        <table class="table">
+                            <tr>
+                                <th>Product</th>
+                                <th>Type</th>
+                                <th>Unit</th>
+                                <th>Quantity</th>
+                                <th>Products Sold</th>
+                                <th>Expenses</th>
+                                <th>Price</th>
+                                <th>Action</th>
+                            </tr>
+                            <tr><td colspan="6">No expired products available</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+    </div>
+ </body>
+</html>

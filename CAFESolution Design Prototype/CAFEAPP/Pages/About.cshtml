@@ -1,0 +1,72 @@
+﻿@page
+@model CAFEAPP.Pages.AboutModel
+@{
+    Layout = Model.IsAuthenticated ? "_Layout" : "_UnauthenticatedLayout";
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About SCC CAFE</title>
+    <link rel="stylesheet" href="/css/ACAbout.css">
+</head>
+<body>
+    @if (!Model.IsAuthenticated)
+                {
+    <div class="container">
+        <nav>
+            <div class="logo">
+                <a class="logoC" href="#">SCC<span class="logos">CAFE</span></a>
+            </div>
+            <ul>
+                <li><a class="logoa" href="/Index">Home</a></li>
+                <li><a class="logoAbout" href="/About">About</a></li>
+                <li><a class="logoa" href="/Contact">Contact</a></li>
+            </ul>
+            <div class="buttons">
+                    <a href="/Login" class="logina">Login</a>
+            </div>
+        </nav>
+    </div>
+    }
+    <section>
+        <h2>Our Mission:</h2>
+        <p>
+            At SCC CAFE, our mission is to empower the community through the production of high-quality, locally-sourced beverages. We believe in sustainable practices and supporting local agriculture, ensuring our products are not only delicious but also environmentally responsible.
+        </p>
+
+        <h2>About SCC CAFE:</h2>
+        <p>
+            Southern Christian College (SCC) is a North Cotabato educational institution in Midsayap. It offers its pupils postsecondary education with first-rate support, as seen by its illustrious facilities, including classrooms, labs, libraries, cafeterias, and more.
+        </p>
+        <p>
+            SCC's production business, the Center of Agriculture and Farmland Entrepreneurship (CAFE), produces different variants of juices and wines. Many people purchase their goods because of their superb quality and excellent taste. The production division of SCC takes pride in utilizing fruits that are acquired locally and implementing sustainable manufacturing techniques to ensure environmental responsibility and community support.
+        </p>
+        <p>
+            SCC keeps growing because of its dedication to quality and delights clients with superb wines and delicious juices that capture the spirit of North Cotabato's rich agricultural history.
+        </p>
+
+        <h2>Key Features:</h2>
+        <ol>
+            <li><strong>Locally-Sourced Ingredients:</strong> Our products are made using fruits sourced from local farmers, ensuring fresh and high-quality beverages.</li>
+            <li><strong>Sustainable Practices:</strong> We are committed to sustainable manufacturing techniques that support environmental responsibility.</li>
+            <li><strong>Community Support:</strong> By purchasing our products, you support the local agricultural community and help sustain local farming practices.</li>
+            <li><strong>High-Quality Products:</strong> Enjoy a range of juices and wines known for their excellent taste and quality.</li>
+        </ol>
+
+        <h2>Join Our Community:</h2>
+        <p>
+            Connect with us and support our mission to provide high-quality, sustainable products. Share your experiences, provide feedback, and join a community dedicated to quality and sustainability.
+        </p>
+
+        <h2>Start Your Journey with SCC CAFE:</h2>
+        <p>
+            Discover the flavors of North Cotabato with SCC CAFE's range of juices and wines. <a class="paragraphA" href="[Your Download Link]">Explore our products</a> now and experience the exceptional quality and taste of our locally-sourced beverages.
+        </p>
+
+        <p>Your journey to exceptional taste starts here!</p>
+    </section>
+
+</body>
+</html>

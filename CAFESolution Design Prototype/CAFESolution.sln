@@ -1,0 +1,33 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33213.308
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "CAFEAPP", "CAFEAPP\CAFEAPP.csproj", "{845C6FD0-63BC-488A-80E3-5A9994F80A00}"
+EndProject
+Project("{00D1A9C2-B5F0-4AF3-8072-F6C62B433612}") = "SCCCAFEDB", "SCCCAFEDB\SCCCAFEDB.sqlproj", "{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{845C6FD0-63BC-488A-80E3-5A9994F80A00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{845C6FD0-63BC-488A-80E3-5A9994F80A00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{845C6FD0-63BC-488A-80E3-5A9994F80A00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{845C6FD0-63BC-488A-80E3-5A9994F80A00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{226F6699-3DE1-4E0D-98F8-7660DA6C4A7C}.Release|Any CPU.Deploy.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A9C364CD-3C9D-43C0-A639-1EA3EE6C8DC0}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,19 @@
+﻿** Highlights
+     Tables that will be recreated with data migrated
+       None
+     Clustered indexes that will be dropped
+       None
+     Clustered indexes that will be created
+       None
+     Possible data issues
+       The column [dbo].[Orders].[TotalAmout] is being dropped, data loss could occur.
+
+** User actions
+     Alter
+       [dbo].[Orders] (Table)
+       [dbo].[InsertOrder] (Procedure)
+
+** Supporting actions
+
+The column [dbo].[Orders].[TotalAmout] is being dropped, data loss could occur.
+

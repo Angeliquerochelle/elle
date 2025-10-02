@@ -1,0 +1,425 @@
+﻿@page
+@model CAFEAPP.Pages.ProductModel
+@{
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        h2.Product-title {
+            text-align: left;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #dddddd;
+            text-align: left;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .add-stocks-form {
+            display: none;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ced4da;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+
+        .btn-primary,
+        .btn-secondary {
+            padding: 10px 20px;
+            font-size: 1rem; 
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-right: 10px;
+            margin-bottom: 10px;
+        }
+
+        .btn-primary {
+            background-color: #007bff;
+            color: #fff;
+        }
+
+        .btn-secondary {
+            background-color: #6c757d;
+            color: #fff;
+        }
+
+        .delete-btn, .edit-btn {
+            padding: 8px 16px;
+            font-size: 1rem;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            background-color: #28a745;
+            color: #fff;
+        }
+
+            .edit-btn:hover {
+                background-color: #218838;
+            }
+        .delete-btn {
+            background-color: #dc3545;
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 999;
+            display: none;
+        }
+
+        .popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            z-index: 1000;
+            display: none;
+        }
+
+        .close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2 class="Product-title">Products</h2>
+        @*<div class="row mt-4">
+            <div class="col-md-12">
+                <button type="button" class="btn btn-primary" onclick="togglePopup('addStocks')">Add Stocks</button>
+                <button type="button" class="btn btn-secondary" onclick="togglePopup('addProduct')">New Product</button>
+            </div>
+        </div>*@
+
+        <form method="post">
+            <div class="form-group">
+                <label for="productId">Product Id:</label>
+                <input asp-for="products.productId" type="text" class="form-control"  name="productId" required>
+            </div>
+            <div class="form-group">
+                <label for="productName">Product Name:</label>
+                <input asp-for="products.productName" type="text" class="form-control"  name="productName" required>
+            </div>
+            <div class="form-group">
+                <label for="productType">Product Type:</label>
+                <select asp-for="products.productType" class="form-control"  name="productType" required>
+                    <option value="None">None</option>
+                    <option value="Juices">Juices</option>
+                    <option value="Wines">Wines</option>
+                    <option value="Others">Others</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="quantity">Quantity:</label>
+                <input asp-for="products.productStocks" type="number" class="form-control"  name="quantity" min="1" required>
+            </div>
+            <div class="form-group" id="optionsInput">
+                <label for="options">Unit:</label>
+                <select asp-for="products.productUnit" class="form-control"  name="options">
+                    <option value="None">None</option>
+                    <option value="Alcohol Percentage">Alcohol Percentage</option>
+                    <option value="Milliliters">Milliliters</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="price">Price:</label>
+                <input asp-for="products.productPrice" type="text" class="form-control"  name="price" required>
+            </div>
+            <button asp-page-handler="UploadProduct" type="submit" class="btn btn-primary">Add</button>
+            <button asp-page-handler="UpdateProduct" type="submit" class="btn btn-primary">Update</button>
+        </form>
+
+        <div style="margin-bottom: 20px;"></div>
+        <table>
+    <tr>
+        <th>No.</th>
+        <th>Name</th>
+        <th>Type</th>
+        <th>Unit</th>
+        <th>Stocks</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+      @foreach (var item in Model.productList)
+       {
+                <tr>
+                    <td>@item.productId</td>
+                    <td>@item.productName</td>
+                    <td>@item.productType</td>
+                    <td>@item.productUnit</td>
+                    <td>@item.productStocks</td>
+                    <td>@item.productPrice</td>
+                    <td>
+                        <span><a role="button"  asp-route-productId="@item.productId" class="edit-btn" asp-page-handler="EditProduct">Edit</a></span>
+                        <span><a role="button"  asp-route-productId="@item.productId" class="delete-btn" asp-page-handler="DeleteProduct">Delete</a></span>
+                    </td>
+                </tr>
+        }
+     
+</table>
+ 
+        <div class="overlay" id="overlay"></div>
+        <div class="popup" id="popup">
+            <span class="close" onclick="togglePopup()">&times;</span>
+            <div id="popupContent"></div>
+        </div>
+    </div>
+
+    <script>
+        function togglePopup(type) {
+            var overlay = document.getElementById("overlay");
+            var popup = document.getElementById("popup");
+            if (overlay.style.display === "none" || overlay.style.display === "") {
+                overlay.style.display = "block";
+                popup.style.display = "block";
+                if (type === 'addStocks') {
+                    document.getElementById("popupContent").innerHTML = `
+                            <h2>Add Stocks</h2>
+                            <form>
+                                <div class="form-group">
+                                    <label for="productName">Product Name:</label>
+                                    <select class="form-control" id="productName" name="productName" required onchange="populateType()">
+                                        <option value="None">None</option>
+                                        <option value="Lemonade">Lemonade</option>
+                                        <option value="Blue Ternate">Blue Ternate</option>
+                                        <option value="Calamansi">Calamansi</option>
+                                        <option value="Mulberry">Mulberry</option>
+                                        <option value="Calabash">Calabash</option>
+                                        <option value="Passion Fruit">Passion Fruit</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="productType">Type:</label>
+                                    <input type="text" class="form-control" id="productType" name="productType" readonly required>
+                                </div>
+                                <div class="form-group" id="millilitersInput" style="display: none;">
+                                    <label for="milliliters">Milliliters:</label>
+                                    <input type="number" class="form-control" id="milliliters" name="milliliters" min="1">
+                                </div>
+                                <div class="form-group" id="alcoholPercentageInput" style="display: none;">
+                                    <label for="alcoholPercentage">Alcohol Percentage:</label>
+                                    <input type="number" class="form-control" id="alcoholPercentage" name="alcoholPercentage" min="0" max="100" step="0.1">
+                                </div>
+                                <div class="form-group">
+                                    <label for="quantity">Quantity:</label>
+                                    <input type="number" class="form-control" id="quantity" name="quantity" min="1" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary">Add</button>
+                            </form>`;
+                } else if (type === 'addProduct') {
+                    document.getElementById("popupContent").innerHTML = `
+               <h2>Add Product</h2>
+               <form method="post">
+            <div class="form-group">
+                <label for="productName">Product Name:</label>
+                <input asp-for="products.productName" type="text" class="form-control" id="productName" name="productName" required>
+            </div>
+            <div class="form-group">
+                <label for="productType">Product Type:</label>
+                <select asp-for="products.productType" class="form-control" id="productType" name="productType" required onchange="toggleOtherTypeInput()">
+                    <option value="None">None</option>
+                    <option value="Juices">Juices</option>
+                    <option value="Wines">Wines</option>
+                    <option value="Others">Others</option>
+                </select>
+            </div>
+            <div class="form-group" id="otherProductTypeInput" style="display: none;">
+                <label for="otherProductType">Other Product Type:</label>
+                <input type="text" class="form-control" id="otherProductType" name="otherProductType">
+            </div>
+            <div class="form-group">
+                <label for="quantity">Quantity:</label>
+                <input asp-for="products.productStocks" type="number" class="form-control" id="quantity" name="quantity" min="1" required>
+            </div>
+            <div class="form-group" id="optionsInput">
+                <label for="options">Unit:</label>
+                <select asp-for="products.productUnit" class="form-control" id="options" name="options" onchange="toggleUnitInput()">
+                    <option value="None">None</option>
+                    <option value="Alcohol Percentage">Alcohol Percentage</option>
+                    <option value="Milliliters">Milliliters</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+            <div class="form-group" id="otherUnitInput" style="display: none;">
+                <label for="otherUnit">Other Unit:</label>
+                <input type="text" class="form-control" id="otherUnit" name="otherUnit">
+            </div>
+            <div class="form-group">
+                <label for="price">Price:</label>
+                <input asp-for="products.productPrice" type="text" class="form-control" id="price" name="price" required>
+            </div>
+            <button asp-page-handler="UploadProduct" type="submit" class="btn btn-primary">Add</button>
+        </form>
+
+        `;
+                }
+            }
+            else if (type === 'updateProduct') {
+                document.getElementById("popupContent").innerHTML = `
+                       <h2>Update Product</h2>
+                       <form method="post">
+                    <div class="form-group">
+                        <label for="productName">Product Name:</label>
+                        <input asp-for="products.productName" type="text" class="form-control" id="productName" name="productName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="productType">Product Type:</label>
+                        <select asp-for="products.productType" class="form-control" id="productType" name="productType" required onchange="toggleOtherTypeInput()">
+                            <option value="None">None</option>
+                            <option value="Juices">Juices</option>
+                            <option value="Wines">Wines</option>
+                            <option value="Others">Others</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="otherProductTypeInput" style="display: none;">
+                        <label for="otherProductType">Other Product Type:</label>
+                        <input type="text" class="form-control" id="otherProductType" name="otherProductType">
+                    </div>
+                    <div class="form-group">
+                        <label for="quantity">Quantity:</label>
+                        <input asp-for="products.productStocks" type="number" class="form-control" id="quantity" name="quantity" min="1" required>
+                    </div>
+                    <div class="form-group" id="optionsInput">
+                        <label for="options">Unit:</label>
+                        <select asp-for="products.productUnit" class="form-control" id="options" name="options" onchange="toggleUnitInput()">
+                            <option value="None">None</option>
+                            <option value="Alcohol Percentage">Alcohol Percentage</option>
+                            <option value="Milliliters">Milliliters</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group" id="otherUnitInput" style="display: none;">
+                        <label for="otherUnit">Other Unit:</label>
+                        <input type="text" class="form-control" id="otherUnit" name="otherUnit">
+                    </div>
+                    <div class="form-group">
+                        <label for="price">Price:</label>
+                        <input asp-for="products.productPrice" type="text" class="form-control" id="price" name="price" required>
+                    </div>
+                    <button asp-page-handler="UpdateProduct" type="submit" class="btn btn-primary">Add</button>
+                </form>
+
+                `;
+            }
+        }else {
+                overlay.style.display = "none";
+                popup.style.display = "none";
+            }
+        }
+
+        function toggleOtherTypeInput() {
+            var productTypeSelect = document.getElementById("productType");
+            var otherProductTypeInput = document.getElementById("otherProductTypeInput");
+
+            if (productTypeSelect.value === "Others") {
+                otherProductTypeInput.style.display = "block";
+            } else {
+                otherProductTypeInput.style.display = "none";
+            }
+        }
+
+        function toggleUnitInput() {
+            var optionsSelect = document.getElementById("options");
+            var otherUnitInput = document.getElementById("otherUnitInput");
+
+            if (optionsSelect.value === "Other") {
+                otherUnitInput.style.display = "block";
+            } else {
+                otherUnitInput.style.display = "none";
+            }
+        }
+
+
+        function populateType() {
+            var productNameSelect = document.getElementById("productName");
+            var productTypeInput = document.getElementById("productType");
+            var millilitersInput = document.getElementById("millilitersInput");
+            var alcoholPercentageInput = document.getElementById("alcoholPercentageInput");
+
+            var typeMap = {
+                "Lemonade": "Juice",
+                "Blue Ternate": "Juice",
+                "Calamansi": "Juice",
+                "Mulberry" : "Wine",
+                "Calabash" : "Wine",
+                "Passion Fruit" : "Wine",
+                
+            };
+
+            var selectedProductName = productNameSelect.value;
+
+            productTypeInput.value = typeMap[selectedProductName];
+
+            if (typeMap[selectedProductName] === "Juice") {
+                millilitersInput.style.display = "block";
+                alcoholPercentageInput.style.display = "none";
+            } else if (typeMap[selectedProductName] === "Wine") {
+                millilitersInput.style.display = "none";
+                alcoholPercentageInput.style.display = "block";
+            } else {
+                millilitersInput.style.display = "none";
+                alcoholPercentageInput.style.display = "none";
+            }
+        }
+
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+

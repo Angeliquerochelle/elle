@@ -1,0 +1,191 @@
+﻿@page
+@model SCC_CAFE.Pages.DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+    var expiredProducts = Model.ExpiredProducts;
+}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <style>
+        .card {
+            margin-bottom: 20px;
+        }
+
+        h2.dashboard-title {
+            text-align: left;
+            margin-top: 20px;
+            margin-bottom: 30px;
+            padding-left: 15px;
+        }
+
+   </style>
+</head>
+
+<body>
+    @if (Model.NotificationAlert == false)
+    {
+        @if (Model.ExpiredProducts != null && @Model.ExpiredProducts.Any())
+        {
+            <div class="alert alert-warning alert-dismissible fade show" role="alert">
+                <strong>Warning!</strong> Some of your products have expired:
+
+                <ul style="margin-left: 23px;">
+                    @foreach (var product in @Model.ExpiredProducts)
+                    {
+                        <li>@product.ProductName (Expired on @product.ExpirationDate?.ToShortDateString())</li>
+                    }
+                </ul>
+                <form method="post" asp-page-handler="CloseAlert">
+                    <button type="submit" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+                </form>
+            </div>
+        }
+    }
+    <h2 class="dashboard-title">Dashboard</h2>
+
+    <div class="container">
+        <div class="row mt-4">
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Daily Sales</h5>
+                        <p class="card-text">Total Sales: ₱@Model.DailySales</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Weekly Sales</h5>
+                        <p class="card-text">Total Sales: ₱@Model.WeeklySales</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Monthly Sales</h5>
+                        <p class="card-text">Total Sales: ₱@Model.MonthlySales</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">Yearly Sales</h5>
+                        <p class="card-text">Total Sales: ₱@Model.YearlySales</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        @if (Model?.ProductTypeGroups != null && Model.ProductTypeGroups.Any())
+        {
+            @foreach (var typeGroup in Model.ProductTypeGroups)
+            {
+                @foreach (var monthGroup in typeGroup.MonthGroups)
+                {
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h3>@monthGroup.Month</h3>
+                                    <h4 class="card-subtitle mb-2 text-muted">@typeGroup.ProductType</h4>
+                                    <table class="table">
+                                        <thead>
+                                            <tr><th>Product</th><th>Unit</th><th>Remaining Stock</th><th>Products Sold</th></tr>
+                                        </thead>
+                                        <tbody>
+                                            @if (monthGroup.ProductList != null)
+                                            {
+                                                @foreach (var product in monthGroup.ProductList)
+                                                {
+                                                    <tr>
+                                                        <td>@product.ProductName</td>
+                                                        <td>@product.UnitValue&nbsp;@product.Unit</td>
+                                                        <td>@product.Quantity</td>
+                                                        <td>@product.SoldProducts</td>
+                                                    </tr>
+                                                }
+                                            }
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            }
+        }
+        else
+        { <div class="row">
+                        <div class="col-md-12">
+                            <div class="card">
+                                <div class="card-body">
+                            
+                            <h3>@Model.currentMonth.ToString("MMMM yyyy")</h3>
+                            <h4 class="card-subtitle mb-2 text-muted">N/A</h4>
+                             <table class="table">
+                                <tr><th>Product</th><th>Unit</th><th>Remaining Stock</th><th>Products Sold</th></tr>
+                                <tr><td colspan="6">No products available</td></tr>
+                              </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        }
+
+        </div>
+    <canvas id="productSalesChart" width="400" height="200"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        var productSalesData = {
+            labels: @Html.Raw(Json.Serialize(Model.LastMonths)),  
+            datasets: [
+        @foreach (var group in Model.GroupedSales)
+        {
+            var randomColor = Model.ProductColors.ContainsKey(group.Key)
+            ? Model.ProductColors[group.Key]
+            : "#000000";
+            <text>
+                        {
+                            label: '@group.Key',
+                        data: [
+                @group.Value.Month1Sales,
+                @group.Value.Month2Sales,
+                @group.Value.Month3Sales,
+                @group.Value.Month4Sales
+                        ],  
+                        backgroundColor: '@randomColor',
+                        borderColor: '@randomColor',
+                        borderWidth: 1
+                                        },
+            </text>
+        }
+                    ]
+        };
+
+        var productSalesChart = new Chart(document.getElementById('productSalesChart').getContext('2d'), {
+            type: 'bar',
+            data: productSalesData,
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true,  
+                    },
+                    x: {
+                        
+                        tickRotation: 45  
+                    }
+                }
+            }
+        });
+
+    </script>
+
+</body>
+
+</html>
